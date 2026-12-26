@@ -1,0 +1,24 @@
+ D videos/clips/import-and-draw-image-trace-workflow.mp4
+ D videos/clips/start-here-browser-and-install-options.mp4
+ D videos/demos/advanced-workflows-cut-laminated-parts--voice-talia.mp4
+ D videos/demos/advanced-workflows-rotary-twistrot-chubby-fish--voice-talia.mp4
+ D videos/demos/customer-improvements/foam-depth-3d-preview.mp4
+ D videos/demos/editing-and-construction-array-and-pattern--voice-talia.mp4
+ D videos/demos/editing-and-construction-join-open-line-to-closed-polygon-silent.mp4
+ D videos/demos/editing-and-construction-keyboard-shortcuts--voice-talia.mp4
+ D videos/demos/editing-and-construction-left-toolbar-tour--voice-talia.mp4
+ D videos/demos/editing-and-construction-select-and-move-silent.mp4
+ D videos/demos/editing-and-construction-slice-shape--voice-talia.mp4
+ M videos/demos/editing-and-construction-smooth.mp4
+ D videos/demos/import-and-draw-crown8-trace-and-clean--voice-talia.mp4
+ D videos/demos/import-and-draw-curved-polyline-guide--voice-talia.mp4
+ D videos/demos/import-and-draw-draw-shapes--voice-talia.mp4
+ D videos/demos/import-and-draw-quick-trace--voice.mp4
+ M videos/demos/machine-and-output-set-home-position--voice-talia.mp4
+ D videos/demos/optimize-and-validate-corner-bridges-silent.mp4
+ D videos/demos/optimize-and-validate-cut-pass-border-silent.mp4
+ D videos/demos/optimize-and-validate-edit-path-points--voice-talia.mp4
+ D videos/demos/optimize-and-validate-nested-inner-first-silent.mp4
+ D videos/demos/proof-and-showcase-egyptian-foam-cut--voice-talia.mp4
+?? videos/demos/optimize-and-validate-cut-simulation-fullscreen-3d--voice-talia.mp4
+?? videos/demos/optimize-and-validate-two-cut-3d-preview--voice-nathan.mp4

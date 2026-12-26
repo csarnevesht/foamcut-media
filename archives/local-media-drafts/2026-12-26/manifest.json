@@ -1,0 +1,17 @@
+[
+  {
+    "originalPath": "videos/demos/editing-and-construction-smooth.mp4",
+    "sha256": "54503da939448b83859c6c2bea889fe345d1bf7cbfa58fa597b97f54e9e6099b",
+    "bytes": 3809853
+  },
+  {
+    "originalPath": "videos/demos/machine-and-output-set-home-position--voice-talia.mp4",
+    "sha256": "87da8b0c4be56b9f8c816f2f1f6042bc2af5d219061d92113c76424297449d20",
+    "bytes": 4210151
+  },
+  {
+    "originalPath": "videos/demos/optimize-and-validate-two-cut-3d-preview--voice-nathan.mp4",
+    "sha256": "57c6b1348f8d016dc5cacf4cc2db850caa75f9df28808853236833a1e83fee97",
+    "bytes": 6125840
+  }
+]
