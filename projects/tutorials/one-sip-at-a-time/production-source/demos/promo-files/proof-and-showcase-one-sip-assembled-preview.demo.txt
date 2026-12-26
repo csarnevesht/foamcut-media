@@ -1,0 +1,53 @@
+name: proof-and-showcase-one-sip-assembled-preview
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-v11/assembly-lesson-start.foamcut via "Load Project"
+Click "Open panels"
+Click "Assembled"
+Zoom to 40
+Pan to 8.4 -6.5
+Subtitle 100ms "Choose the letters · Keep their openings" spoken "Let's make the words sit on the base as separate foam pieces. Open the right side panels, find Three D Preview, and choose Assembled. The base and other parts are already set up here. In Choose shapes, click Select area. Place points around all three lines of lettering, then double click to finish. Uncheck Shape one, the base. Keep the letters and their inner openings selected."
+Click "Select area"
+Click world 3.3 -3.9
+Click world 13.5 -3.9
+Click world 13.5 -0.4
+Click world 3.3 -0.4
+Double-click canvas 600 600
+Set "Select shape 1 at center 8.4, -2.1 · 10.8 × 3.8" to "false"
+Wait 2s
+Screenshot assembled-letters-selected
+Subtitle 100ms "Generate Path is for cutting · Reopen Panels" spoken "Generate Path creates the cutting route. It does not tell the preview that these letters are separate parts. Here we generate the selected letters using Classic. Even with the letters still selected and a path generated, you can close the right panel and click its tab to open it again. You do not need to generate a path just to use Assembled Preview."
+Click "Generate Path"
+Click "Classic"
+Wait 3s
+Click "Close panels"
+Wait 1s
+Click "Open panels"
+Wait 2s
+Screenshot assembled-panel-reopened
+Subtitle 100ms "Make selected shapes separate pieces" spoken "Back in Assembled, the selected letters are ready. Click Make selected shapes separate pieces. Their outer outlines become independent foam parts. The inner outlines stay openings in the letters. Leave the base unselected, so this change applies only to the lettering."
+Click "Make selected shapes separate pieces"
+Wait 2s
+Subtitle 100ms "Thickness 0.25 · Front position 0.75" spoken "Thickness is how thick the letters will look. Enter zero point two five inches for quarter inch letters. Front position places the back of the letters above the back of the base. Our base is zero point seven five inches thick, so enter zero point seven five here. Choose a cream color, then click Apply to selected pieces. Now the letters sit on the front of the solid brown base."
+Set "Assembly thickness" to "0.25"
+Press Tab
+Set "Assembly elevation" to "0.75"
+Press Tab
+Set "Assembly color" to "#fff1d4"
+Click "Apply to selected pieces"
+Wait 3s
+Screenshot assembled-raised-letters
+Subtitle 100ms "Save the assembly with your project" spoken "These are preview settings. They do not move the cutting outlines or change the generated G code. Save the FoamCut project to keep the colors, thicknesses, and assembly positions. Your downloaded cutting program remains a separate file for the machine."
+Click "Deselect all"
+Click "File"
+Click "Save Project"
+Wait 2s
+Subtitle 100ms "Full Screen · Inspect the raised lettering" spoken "Click Full Screen for a closer look. Drag inside the preview to rotate the finished display. Notice the solid base behind the raised words, including through the letter openings. This is FoamCut's native Assembled Preview. Use Cut shapes when you want to return to reviewing the cutting geometry."
+Click "Open 3D preview fullscreen"
+Wait 3s
+Drag canvas from 720 420 to 790 450
+Wait 3s
+Screenshot assembled-fullscreen
+Wait 3s

@@ -1,0 +1,22 @@
+name: proof-and-showcase-one-sip-view
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-video/assembly.foamcut via "Load Project"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Subtitle 100ms "Fit · See the whole design without resizing it" spoken "Fit adjusts the view so you can see the whole drawing. It changes how closely you are looking, not the size of your foam parts. In this toolbar, use the Fit drawing in view magnifier."
+Spotlight "Fit drawing in view"
+Click "Fit drawing in view"
+Wait 3s
+Screenshot coffee-view-fit
+Subtitle 100ms "Window zoom · Inspect one area, then Fit again" spoken "Window zoom lets you choose one region. Click its dashed-box icon, then drag around the mug's face. You are only zooming in. Click Fit again to return to the complete display."
+Spotlight "Zoom to a window"
+Click "Zoom to a window"
+Drag world from 5 -8.8 to 11 -4
+Wait 3s
+Screenshot coffee-view-window
+Click "Fit drawing in view"
+Wait 2s
+Screenshot coffee-view-return

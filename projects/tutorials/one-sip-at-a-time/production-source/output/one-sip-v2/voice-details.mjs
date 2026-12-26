@@ -1,0 +1,5 @@
+import fs from'node:fs';import{synthesizeSpeechClip}from'../../demos/scripts/tts.mjs';
+process.env.PW_TTS_VOICE_ID='xt1AC3mKnyqJYvD3KK90';process.env.ELEVENLABS_STABILITY='0.5';process.env.ELEVENLABS_SIMILARITY_BOOST='0.75';for(const k of['ELEVENLABS_STYLE','ELEVENLABS_SPEED','ELEVENLABS_USE_SPEAKER_BOOST'])delete process.env[k];
+const lines={
+'organize-6-final':'The cup is now out of the way. Move the little heart beside the exposed coffee and face outlines. Box select lets us select these five details with one rectangle. Group them, then move the group into a separate row. You can cut these surface details from thin foam, or use them as painting references. The small heart will be red.'};
+fs.writeFileSync('output/one-sip-v2/organize-detail-polish.json',JSON.stringify(lines,null,2));for(const[name,text]of Object.entries(lines)){const outputPath=`output/one-sip-v2/audio/${name}.mp3`;if(!fs.existsSync(outputPath))await synthesizeSpeechClip({text,outputPath,provider:'elevenlabs',voice:'Talia - Warm Confident Narrator',modelId:'eleven_v4'});console.log(name);}

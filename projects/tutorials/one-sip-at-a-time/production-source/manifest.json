@@ -1,0 +1,1077 @@
+[
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-assembled-preview-confirmation.spec.ts",
+    "sha256": "9b67d93d270aa732fcd5afccccc5b6fa5336d3129c691f904f9f2fc5d24dde82",
+    "bytes": 15669
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-assembled-preview-fullscreen.spec.ts",
+    "sha256": "2d4cd85624b0fa56b372407c4b8eaa42d2f9d8ae9991987d6baf09af8a4d0b13",
+    "bytes": 15960
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-assembled-preview.spec.ts",
+    "sha256": "1a04a26bb8775d5e67a13fdae63590bcfe6e46c0be29f5dfc865027c357b1918",
+    "bytes": 15648
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-base-lessons.spec.ts",
+    "sha256": "4b2aabcb6ddf6001eed3f2fa57d6d6eea7bd7bf3e21804690ce99aadad866944",
+    "bytes": 11048
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-base-refine.spec.ts",
+    "sha256": "d2b2c73fca02dc3b93c52b684d2f73cbd5626b2ce93acba183747cf61d7278d1",
+    "bytes": 17013
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-connect-auto-fitted.spec.ts",
+    "sha256": "043ddbd1011e33df882b3a44b4506c9bca4569759af358355f46166d99dddbf4",
+    "bytes": 29050
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-connect-exports.spec.ts",
+    "sha256": "746e960ce6b4eebc0dde626753d8b570915887c9cb62f40f46136d0179207cb5",
+    "bytes": 18552
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-connect-fitted.spec.ts",
+    "sha256": "ed7403d395f4d7b87c9c3b72e2b859f32918f516a20863136d61d07342223805",
+    "bytes": 28919
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-connect-fixed-exports.spec.ts",
+    "sha256": "8bd14fd03d9b75633a26d06311754ed5a440aa170803fd88ad2e4eaf2398ed98",
+    "bytes": 18582
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-connect-fixed-fitted.spec.ts",
+    "sha256": "b0cfada3f97d6e764b2b73a91c459cced8f450b2ccc3ea8bc00cfcf730b2fbe9",
+    "bytes": 29053
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-connect-fixed-native-3d.spec.ts",
+    "sha256": "1e92dcb9563818b989b3e030ea26682d0b9d975051fe9b217c5fda87ccdf04d9",
+    "bytes": 9048
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-connect-fixed-organize.spec.ts",
+    "sha256": "91b4057da82073d36854fa1c697d4d1843496977d81e4f130b42b860407648df",
+    "bytes": 23420
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-curve-base-output.spec.ts",
+    "sha256": "9e3a2a489133bb822ba9a6dddeec17e4cdd4b50ab549959d0be6394aa987d659",
+    "bytes": 9946
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-curve-point-base.spec.ts",
+    "sha256": "a3a0748e565d30bd59eba2f6899a3b2da776fce604c1a3fa34158a3679e5d7ee",
+    "bytes": 15424
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-exports.spec.ts",
+    "sha256": "c8fcc30154bb6c793700caf48f158f5f9ebfc7bb0174f7cc62af148761a53826",
+    "bytes": 18478
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-fitted.spec.ts",
+    "sha256": "b8c101b89c52691b92c7a857a89ee5324b64c90a3cb8879f779a489186aeed42",
+    "bytes": 27927
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-moment-exports.spec.ts",
+    "sha256": "4f913f98e9ae0a4fe3a62c116ab8bf6a34b465dbe0d046f0f44a6f9d11d762e0",
+    "bytes": 18547
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-moment-fitted.spec.ts",
+    "sha256": "993c320a077d3b0996070d3b94b407a5a041c6e6ab5fb9a19911bd609c7b9b1c",
+    "bytes": 27934
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-moment-organize.spec.ts",
+    "sha256": "03e9660028f07474ad150e33d6fe1e9087ca13e808a3cc744e8e9130c60a7a15",
+    "bytes": 23383
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-mug.spec.ts",
+    "sha256": "f4d2e727c5edb69ba6ea0879d81cb74c9905e6f9d40616cc05ae4480ed2fa651",
+    "bytes": 12713
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-native-3d.spec.ts",
+    "sha256": "30a477197c49cab110a7e0abdbe8461f1a4c5c4d4e8ac6487d1fbce36d38b35d",
+    "bytes": 9034
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-organize.spec.ts",
+    "sha256": "8a9d8e6c2a9ebaadd3f031fd4be786daf7fd8b053a75a7efff5e7ec95d023237",
+    "bytes": 26817
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-point-undo.spec.ts",
+    "sha256": "8534f7c3ca3d783e99c0f3dac1b8183620d12335ca0d0986b10936d7d9ba26bf",
+    "bytes": 9422
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-routes.spec.ts",
+    "sha256": "27ce37e53aef5774a5aaaad068b159078ab9eeb6a2f67ddafb83b00535c7ab28",
+    "bytes": 22364
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-smooth-base-lessons.spec.ts",
+    "sha256": "85750b40f22846900972d127ba3170b8e08485396cca0a5e5b787a0a438a6bad",
+    "bytes": 11055
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-smooth-base.spec.ts",
+    "sha256": "bb2704304de5c576e9e7df505cd970a39f4728bba41d84a50803ce633562b7b6",
+    "bytes": 15174
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-smooth-exports.spec.ts",
+    "sha256": "79405e30bfd13d672a796266d85cf807e76d759b53188cc72c55f51e645153e6",
+    "bytes": 18547
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-smooth-fitted.spec.ts",
+    "sha256": "337c341a38fc79d16eab176d4c1c448e2a645b4ebf4ca82a606f89c934f0b5f6",
+    "bytes": 27934
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-smooth-organize.spec.ts",
+    "sha256": "a0174302587842d4b0f4cb99cde65cf91683d9528ff5786587c44c38523ede75",
+    "bytes": 23383
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-smooth-point-undo.spec.ts",
+    "sha256": "5c230486a139a6a5f306815a3102a6ce08fc974b03c141e2d61c4c90250e8137",
+    "bytes": 9429
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-tail.spec.ts",
+    "sha256": "0023dc25d7ce3653301a642096360f6d2257e5ea986bb6693c85becbb695adf9",
+    "bytes": 27519
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip-view.spec.ts",
+    "sha256": "c6455cdd9133620ae0fbc0306ab524835ce018feed602743fe5ab9dea6ce1c41",
+    "bytes": 9412
+  },
+  {
+    "path": "demos/generated-promo/proof-and-showcase-one-sip.spec.ts",
+    "sha256": "565d64f984e28ef1e2bc008390244569a256cd4ec99ddd45e5b1f710fc23b834",
+    "bytes": 36159
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-assembled-preview-confirmation.demo.txt",
+    "sha256": "0443feebb9a1faceafcfa6ce03bc1536e818f4de1c65c198e1a6bfe842d46547",
+    "bytes": 3466
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-assembled-preview-fullscreen.demo.txt",
+    "sha256": "af9db526d49ca4003668dd2a69c6f5987bc8aed7270b4d9c001fd7604fa596e7",
+    "bytes": 3553
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-assembled-preview.demo.txt",
+    "sha256": "10e80ed49326e36474b8bc66ecc98a6882c22c903ee594f92c189eadb32eceea",
+    "bytes": 3449
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-base-lessons.demo.txt",
+    "sha256": "83752ffa7bf2c95d74b6482f60dbc06c6ed4d2bf0e0646445d81ecba4895e13e",
+    "bytes": 1504
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-base-refine.demo.txt",
+    "sha256": "1e8c1549b02afda5391d1832b5c8c40651736cdb79cd93c01cc8c9e9b40439e2",
+    "bytes": 3386
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-connect-auto-fitted.demo.txt",
+    "sha256": "a6a0113d348ec078013f26020e8b878ea2d9f3fb526c6cf82ddf18c2481dc004",
+    "bytes": 7402
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-connect-exports.demo.txt",
+    "sha256": "6e50d7eacddb2fab7e455b33b4b53689249e2ccbb992532297d6e1ade8389fac",
+    "bytes": 3993
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-connect-fitted.demo.txt",
+    "sha256": "7a802fa5d9c52868507cb26523343e5cb12daa60dbfce7e9bd45736db31dbc71",
+    "bytes": 7312
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-connect-fixed-exports.demo.txt",
+    "sha256": "a250aa4236dcaed059cd6614792379010b3dc90e400d476e1ae039ea4d0eb704",
+    "bytes": 4011
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-connect-fixed-fitted.demo.txt",
+    "sha256": "20a02d0b4cf23c8fee1879fbb327bd2f72d16883f2b2e0df12c787abb08d744f",
+    "bytes": 7382
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-connect-fixed-native-3d.demo.txt",
+    "sha256": "cb404e7cbd5267382cb9a7ed248cb3ffa17a4b0cc47a61cedac8eb13a76045cd",
+    "bytes": 872
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-connect-fixed-organize.demo.txt",
+    "sha256": "e683ff579c2e0027c702c331759233df1da9b2742ce76b221aaca9ec4eb0d634",
+    "bytes": 5585
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-curve-base-output.demo.txt",
+    "sha256": "f9ffd607e572a59c64d688be1c6d7f48dc206358df670ae1064b26196dd888a8",
+    "bytes": 1208
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-curve-point-base.demo.txt",
+    "sha256": "a5d4088ba567e56b1de36c9c8d3415ba64c585bfb900a998f0ec4ca24f11e6e1",
+    "bytes": 3043
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-exports.demo.txt",
+    "sha256": "ff8341cb7e53db124b01e205c874efdd077bee68d28dd732a4dc425fad48b858",
+    "bytes": 3952
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-fitted.demo.txt",
+    "sha256": "376509199c83f26114b600259549ce3a441114be38faddfc3a1784d39fa16e51",
+    "bytes": 6842
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-moment-exports.demo.txt",
+    "sha256": "ec3eac909f4506cb97d463ab09447f9e4e7a41459ef64778ce42cc16dd319406",
+    "bytes": 3990
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-moment-fitted.demo.txt",
+    "sha256": "186629f5da8edf381a47c11c32cc25e427290c4013d68668d05e2991331ae1b7",
+    "bytes": 6849
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-moment-organize.demo.txt",
+    "sha256": "366145bc89713a7710ad4cb758259f08155a47c2d98d6542ad600bf926008ed3",
+    "bytes": 5563
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-mug.demo.txt",
+    "sha256": "1816e10c94278d823be13bf6bf028c7bb660540991cb5685ea4fd7f04362c899",
+    "bytes": 2026
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-native-3d.demo.txt",
+    "sha256": "750ce4ad39841abcecae735b5b29fa53c056e1dddd026861dd48589bca581307",
+    "bytes": 858
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-organize.demo.txt",
+    "sha256": "638b38a4cd2ad87f2c217d8438aa786f65f0fc81bd3cb096021bd561521a937d",
+    "bytes": 6435
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-point-undo.demo.txt",
+    "sha256": "ae55af5861b132204c8e48ba3eb6f0092830baac4a5ff1620f454e2da56aa0e2",
+    "bytes": 969
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-routes.demo.txt",
+    "sha256": "00ede26f021ffad24f1c5e9e5149021ee538a5bcabbbb5b3eaf668acc5e16c5e",
+    "bytes": 5351
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-smooth-base-lessons.demo.txt",
+    "sha256": "68737488825ab544f45ce14fe8a7a3b0c9bc7591865d9a296b6c09792a07608f",
+    "bytes": 1511
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-smooth-base.demo.txt",
+    "sha256": "f3e27f73c41d95ae19335c399ea88c76ace20dfc9146ac890753f6a1456e5ddf",
+    "bytes": 2933
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-smooth-exports.demo.txt",
+    "sha256": "0686bfb56ddd51d74019a2fba304a13af07b622535bccf02450e061f66a4fd52",
+    "bytes": 3990
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-smooth-fitted.demo.txt",
+    "sha256": "d28fb84bdfb63e594a01246823c0cc0df87fe88e4db70110b454ca634f838780",
+    "bytes": 6849
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-smooth-organize.demo.txt",
+    "sha256": "9e7c96871e22253dab5f29e04a88a16d6d683e455b90f3810ef81de13444d712",
+    "bytes": 5563
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-smooth-point-undo.demo.txt",
+    "sha256": "bd43fdb670b3ad58bbb004c0a34309db65590ec7509337d4ef099be74accd482",
+    "bytes": 976
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-tail.demo.txt",
+    "sha256": "82a5b637b2cadf8bcce8ca1740a06bbe6d8a62814dc3b7eddec3ceefad22bb3d",
+    "bytes": 7079
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip-view.demo.txt",
+    "sha256": "e1afe9cdd5fe3ea63250ad7367b2986498855a24cda6a328975aa1cf243cf62a",
+    "bytes": 1053
+  },
+  {
+    "path": "demos/promo-files/proof-and-showcase-one-sip.demo.txt",
+    "sha256": "dbcc8ed14f25cbff53e8e5b2baf101f2c0c83b677dad52c01cedb69a90b9a072",
+    "bytes": 10050
+  },
+  {
+    "path": "output/one-sip-v10/edit.json",
+    "sha256": "b756600919878451ed07b56993f172e5942edf1378269e3a7a34f47c98bc8b60",
+    "bytes": 41120
+  },
+  {
+    "path": "output/one-sip-v10/fit-narration.json",
+    "sha256": "3df5719ff0b4a2a950836bcf7ccf0b7462a36f9cf5804a7bb0bc8a3fdf734533",
+    "bytes": 2903
+  },
+  {
+    "path": "output/one-sip-v10/package.py",
+    "sha256": "c1ce7a390e1ce83a34ff66da3817b28025d6500a1397a804b35a1a0b5574e6ac",
+    "bytes": 3344
+  },
+  {
+    "path": "output/one-sip-v10/render-reel.py",
+    "sha256": "55e2ec6ba63b308b7c9920bfe726c45a13393e5abd8483ff15effd2db6fde626",
+    "bytes": 5428
+  },
+  {
+    "path": "output/one-sip-v10/render.py",
+    "sha256": "4dbf7ad910b31490f1142fc1cf289022666eac76209f2e4f1c78338cb3ba2525",
+    "bytes": 5597
+  },
+  {
+    "path": "output/one-sip-v10/review.py",
+    "sha256": "ea386819a497ba76465785139f330a3a874de42e6e058ba4e3312d991af954d0",
+    "bytes": 1901
+  },
+  {
+    "path": "output/one-sip-v10/voice.mjs",
+    "sha256": "c0a8f00a0f688d0f90ff9185f3b77dbcd7b9bcd654a9d61c4d49e4fc36fefa3d",
+    "bytes": 839
+  },
+  {
+    "path": "output/one-sip-v11/deliver.py",
+    "sha256": "d591e66150456b73bcade43f5e8f477fd52f9cc1ae5591913a2ec365f6b379dc",
+    "bytes": 1004
+  },
+  {
+    "path": "output/one-sip-v11/edit.json",
+    "sha256": "3e253e5fadc6495c3c59a8f41edb9b44060d7c94d2c0ff3d4160418dc896a56d",
+    "bytes": 45996
+  },
+  {
+    "path": "output/one-sip-v11/montage.py",
+    "sha256": "56969e724c55f75efa205a087834046bcba99df0273814fa293341a51bdfffb2",
+    "bytes": 1437
+  },
+  {
+    "path": "output/one-sip-v11/narration.json",
+    "sha256": "59c8f903e0d62a7599597131f03be6328484bca689e04231c0c4aaadbe0d5387",
+    "bytes": 1966
+  },
+  {
+    "path": "output/one-sip-v11/package.py",
+    "sha256": "3d7a7053d82710db62954eee945f215471a07bb71f14eb7df20088fda0c19b8d",
+    "bytes": 3475
+  },
+  {
+    "path": "output/one-sip-v11/render-reel.py",
+    "sha256": "fed04a32ce6347089ee94bc5971b4fce0004e9d335d75cf6800dd37f0022a38c",
+    "bytes": 5665
+  },
+  {
+    "path": "output/one-sip-v11/render.py",
+    "sha256": "bce4bbde3dea81b748abcd6f19ff8667dc4f2bf302bbebc356997deb72ca6056",
+    "bytes": 4354
+  },
+  {
+    "path": "output/one-sip-v11/verify-media.py",
+    "sha256": "ad7b31f9224fba059cf3a2ca5b4c7933e313e1b9e640883f8092c45e2f36be1c",
+    "bytes": 1674
+  },
+  {
+    "path": "output/one-sip-v11/voice.mjs",
+    "sha256": "8c3b7e25df454b6565200e5958cb05cc2412df071f41507445696a3ae3882810",
+    "bytes": 1302
+  },
+  {
+    "path": "output/one-sip-v12/chapters.py",
+    "sha256": "cea93f21a560f44bc90b687f08a4d1ec465c6fa09aea0a1e99e83154206b4ef8",
+    "bytes": 1060
+  },
+  {
+    "path": "output/one-sip-v12/deliver.py",
+    "sha256": "b323a77d6471c3b9a8cef420359aa16d018c37cf1d42f1aeae309f5d35a0e521",
+    "bytes": 1021
+  },
+  {
+    "path": "output/one-sip-v12/edit.json",
+    "sha256": "46c0dec13b50a734f4bdfb77969f261bddec30641ec030a5ec246826cab4399a",
+    "bytes": 47770
+  },
+  {
+    "path": "output/one-sip-v12/montage.py",
+    "sha256": "912eeac887a532d425382b43818b98cf3d9367c5efb73e183df9c7ea69ea9484",
+    "bytes": 1480
+  },
+  {
+    "path": "output/one-sip-v12/narration.json",
+    "sha256": "5b875777429d54bc90959bd7c1e36859ed48f7b58b1a5cd90f1f62b1a2dc85c7",
+    "bytes": 1952
+  },
+  {
+    "path": "output/one-sip-v12/new-narration.json",
+    "sha256": "6fca30a14883f4f0d74d0a00515ff96304de9b575908918a530f9e7dbf2466da",
+    "bytes": 1529
+  },
+  {
+    "path": "output/one-sip-v12/package.py",
+    "sha256": "9c3c52ad61cbe2e93c76346a9d822df914d017f1a123c4f623268f73c7f59760",
+    "bytes": 3921
+  },
+  {
+    "path": "output/one-sip-v12/render-reel.py",
+    "sha256": "d5f468a1c13f07bd069f7b79d1bae6ddd0b413175a92c597f6de98d8297c4e8c",
+    "bytes": 5674
+  },
+  {
+    "path": "output/one-sip-v12/render.py",
+    "sha256": "2209ae0306cb00fba4f6e27442b03b232c0c0add7d27d6059fda634bdd11c2f0",
+    "bytes": 6096
+  },
+  {
+    "path": "output/one-sip-v12/verify-media.py",
+    "sha256": "bd7586755794acf3587e4a14c1a0688fd3aa8d814833acd7f1ec947baf198fd1",
+    "bytes": 1871
+  },
+  {
+    "path": "output/one-sip-v12/voice.mjs",
+    "sha256": "166e3c9f677bf386fa8b598f47f6844077114abee601a4fbac5a7355dc86aad5",
+    "bytes": 741
+  },
+  {
+    "path": "output/one-sip-v13/chapters.py",
+    "sha256": "8044154f9bc2b4291773e24f36876f61096a5ef5f978da33a1e191248376b4e8",
+    "bytes": 1060
+  },
+  {
+    "path": "output/one-sip-v13/deliver.py",
+    "sha256": "135bf2ebf1a56641266d4247ef85f2989b5028069f10142f2a7fcf644aa13de2",
+    "bytes": 1028
+  },
+  {
+    "path": "output/one-sip-v13/edit.json",
+    "sha256": "e1dcbd7c1ffffb3b1b072dd0eeac236387c53fe4fc382e81409070d59ad40b70",
+    "bytes": 48212
+  },
+  {
+    "path": "output/one-sip-v13/montage.py",
+    "sha256": "912eeac887a532d425382b43818b98cf3d9367c5efb73e183df9c7ea69ea9484",
+    "bytes": 1480
+  },
+  {
+    "path": "output/one-sip-v13/package.py",
+    "sha256": "4f23583a99122a8be432ab6844872557897e280c97c0b9b0f30ea7926b6a2d5a",
+    "bytes": 3921
+  },
+  {
+    "path": "output/one-sip-v13/render-reel.py",
+    "sha256": "6b68fe4edf34beeb6768dcb8102072b79613d53cc97e735dd0f4a13347a7e9c3",
+    "bytes": 5674
+  },
+  {
+    "path": "output/one-sip-v13/render.py",
+    "sha256": "fab0fbb71b593704c11a615c18da60716e4bf1470c1a97a0a4ec8448c91292fb",
+    "bytes": 3788
+  },
+  {
+    "path": "output/one-sip-v13/verify-media.py",
+    "sha256": "0f00619f45a51ec4ecd608627dc184940f4afbbea62e101926886cc54c852b2f",
+    "bytes": 1871
+  },
+  {
+    "path": "output/one-sip-v2/base-narration.json",
+    "sha256": "1a3a478a64eb408f402414d2c7c4f4ca10ec878b2797b658ccf67757dc45da70",
+    "bytes": 1235
+  },
+  {
+    "path": "output/one-sip-v2/build-exports.mjs",
+    "sha256": "4f229ff5f29ab0d33130a0182a8be7c54f37a72c89fd0a2c379009c391e9bdf4",
+    "bytes": 1395
+  },
+  {
+    "path": "output/one-sip-v2/build-fitting-demo.mjs",
+    "sha256": "0dd84e2705105ad4afc2fdfcd24c75ef476a306c1e1c0c800df031bb69abd28c",
+    "bytes": 8494
+  },
+  {
+    "path": "output/one-sip-v2/build-organize-demo.mjs",
+    "sha256": "2e9d619a472111a984b005752c3cae7bb42999f2445b54deae47c8c1c132c73d",
+    "bytes": 8055
+  },
+  {
+    "path": "output/one-sip-v2/edit.json",
+    "sha256": "e3b6265fdc69874518094b1c4e2cb860984fa1fb74d3aa7a3e7b6a67e04dcbf3",
+    "bytes": 35225
+  },
+  {
+    "path": "output/one-sip-v2/fit-narration.json",
+    "sha256": "158f523c027c221e8ec09e05439165daf67fa137aa969a9a7cf82a64ad9c2437",
+    "bytes": 2436
+  },
+  {
+    "path": "output/one-sip-v2/make-delivery.mjs",
+    "sha256": "07c1f498464895aea92e55eea328768a212a3cff3f5e9c3c79f059f8fc361700",
+    "bytes": 1371
+  },
+  {
+    "path": "output/one-sip-v2/misc-narration.json",
+    "sha256": "1d03c320f958b39a58872315f3b56682beb744b085c3255ba286e238ad69916c",
+    "bytes": 436
+  },
+  {
+    "path": "output/one-sip-v2/organize-narration.json",
+    "sha256": "fa8a407ea5fc16ed030cd09f7c259dfb6f46a5ed5f23174ff0ac55885c3b9731",
+    "bytes": 1908
+  },
+  {
+    "path": "output/one-sip-v2/package.py",
+    "sha256": "0c1ae8b4901aa4add184c54ce8b5722839ded40733b75779f74dd867bb00e05f",
+    "bytes": 2151
+  },
+  {
+    "path": "output/one-sip-v2/polish-narration.json",
+    "sha256": "39e8af5a30e4c3631a7e1a85d90e4f1734817b8223bea443075859d3472c866c",
+    "bytes": 1141
+  },
+  {
+    "path": "output/one-sip-v2/prepare-fit.mjs",
+    "sha256": "ed4663c0ee42aaff5957ad4c922faa70886af9375fc48cebc6cae1ae2a4b1b70",
+    "bytes": 4804
+  },
+  {
+    "path": "output/one-sip-v2/probe-fit.mjs",
+    "sha256": "4b911ec7d2d2a429a5f3a59cb2a8aa87620b019a37c7c0f0faf279f990e96c5a",
+    "bytes": 1433
+  },
+  {
+    "path": "output/one-sip-v2/render-reel.py",
+    "sha256": "c33afddc090411aae9e0c2a44b7af80b2e4d30db71283a9ac3c0924f0096ad4e",
+    "bytes": 5111
+  },
+  {
+    "path": "output/one-sip-v2/render.py",
+    "sha256": "fde3e73f27128a1ccc7453728f946af7a0ded4758a513fbce368c0a13d26dbaa",
+    "bytes": 7870
+  },
+  {
+    "path": "output/one-sip-v2/review.py",
+    "sha256": "b8c60749f85ff1932bd7f8ee34e398e704c5a5670b61947cd604a0b037bb71cd",
+    "bytes": 1897
+  },
+  {
+    "path": "output/one-sip-v2/validate-project.mjs",
+    "sha256": "2966c717d9b63f1b9a54fb1ccb138a3226149b7348f4f269740f4e95b5c289c1",
+    "bytes": 1327
+  },
+  {
+    "path": "output/one-sip-v2/verify-routes.mjs",
+    "sha256": "7a89b366431984f52cab408f012cf68f75c32547116e910f26d1f3c38f0feb1b",
+    "bytes": 1211
+  },
+  {
+    "path": "output/one-sip-v2/voice-base.mjs",
+    "sha256": "4507ef9bb27fa2a5e54252488ac1f9d9a7ecebd5d1d965e5ae258b552f6c5ebb",
+    "bytes": 914
+  },
+  {
+    "path": "output/one-sip-v2/voice-details.mjs",
+    "sha256": "3e403091e9de90b7367ed1c2be8ff629a73d4026af06f442c67449fa193c5743",
+    "bytes": 1074
+  },
+  {
+    "path": "output/one-sip-v2/voice-fit-final.mjs",
+    "sha256": "902472a4c53ab07fe7cc7f80c4d34d5e3686136ed7df05a16e0dbd1c84d755e1",
+    "bytes": 848
+  },
+  {
+    "path": "output/one-sip-v2/voice-fit-update.mjs",
+    "sha256": "fc456a20dc96545af80e344ff9419d4331165e308faddb5b3ad1437f74e64f12",
+    "bytes": 855
+  },
+  {
+    "path": "output/one-sip-v2/voice-fit.mjs",
+    "sha256": "31f7c67be2bd8b248b420946001a1cb500c6669d58a8071a2704110fcb76e11d",
+    "bytes": 847
+  },
+  {
+    "path": "output/one-sip-v2/voice-misc.mjs",
+    "sha256": "d0791a3ffd0d115026e23000c718887b0660300baff5762cbc3763a5d495cbe0",
+    "bytes": 1137
+  },
+  {
+    "path": "output/one-sip-v2/voice-organize-polish.mjs",
+    "sha256": "47553cbded48bd8c7f2aa40f61b42133c44d157c7306b0ca035ee2a15c31d549",
+    "bytes": 1617
+  },
+  {
+    "path": "output/one-sip-v2/voice-organize.mjs",
+    "sha256": "f3bdabe42a1d5d52dc0fb0c36c022c4e5ae710c6fc95dd935ea3a308daa28be9",
+    "bytes": 849
+  },
+  {
+    "path": "output/one-sip-v2/voice-polish.mjs",
+    "sha256": "b6b7632d05dc15291f767fcd31be7786b14a9f948f90febebbfe622293d80cb7",
+    "bytes": 1845
+  },
+  {
+    "path": "output/one-sip-v3/build-exports.mjs",
+    "sha256": "7731385975bb0448eda6e898c7f201fb2fd19a189264c9b0400f610dd1652753",
+    "bytes": 1833
+  },
+  {
+    "path": "output/one-sip-v3/build-fitting-demo.mjs",
+    "sha256": "98f0f051755dc68f22a0424866cbf4457c8e45151d71df3030e655709b06aa9a",
+    "bytes": 8505
+  },
+  {
+    "path": "output/one-sip-v3/build-organize-demo.mjs",
+    "sha256": "7d0aa9ebd1a8582457f9cfa260b86515c095beb3b99cf7140527487d462a3031",
+    "bytes": 7804
+  },
+  {
+    "path": "output/one-sip-v3/edit.json",
+    "sha256": "d80138cc04c4b6ca9a1d5efff49e940bc08f526db536a3a7e3d6be2951a98d04",
+    "bytes": 35874
+  },
+  {
+    "path": "output/one-sip-v3/make-delivery.mjs",
+    "sha256": "d81f765b118c1ae87b8f096a054a435f83fbd8f9ff65e6f9ff43f601c41186d9",
+    "bytes": 1399
+  },
+  {
+    "path": "output/one-sip-v3/narration.json",
+    "sha256": "932cc5ea4e4223131965edf872229ae3b17a7d5b679f4ae55e967ed982de310b",
+    "bytes": 2233
+  },
+  {
+    "path": "output/one-sip-v3/package.py",
+    "sha256": "3f2049ea80913d159b27f55c06280b339100267c538dc660a13f98e11ec3583c",
+    "bytes": 2495
+  },
+  {
+    "path": "output/one-sip-v3/prepare.mjs",
+    "sha256": "ba64dea94a0d771db128ef7546f61deb68f57aefe68c520d17d51765e91b1116",
+    "bytes": 2195
+  },
+  {
+    "path": "output/one-sip-v3/render-reel.py",
+    "sha256": "4ca5db5316a485ff1e0421119f5fad7aa2f90f816cc5c35bae935889ecddee2d",
+    "bytes": 5134
+  },
+  {
+    "path": "output/one-sip-v3/render.py",
+    "sha256": "5c070094f12b68d800024128a8090dbfabc30d8995c1eaf99e083141547748b4",
+    "bytes": 6245
+  },
+  {
+    "path": "output/one-sip-v3/review.py",
+    "sha256": "443fd999950686683a8406a3875de4c932081413cbae94763f140668d0aca78a",
+    "bytes": 1897
+  },
+  {
+    "path": "output/one-sip-v3/validate.mjs",
+    "sha256": "f92ec416422775c79365d7d0a7286c9c273ede948a135558bc4072d480329ebe",
+    "bytes": 2044
+  },
+  {
+    "path": "output/one-sip-v3/verify-routes.mjs",
+    "sha256": "d8ca962f4d87760b3133644043ae89948cfe87905cea1f6e344448234b53a685",
+    "bytes": 1229
+  },
+  {
+    "path": "output/one-sip-v3/voice.mjs",
+    "sha256": "b2f164b78869579a79215fba5b8669a0a93931d296d94a21b1de26fb5549703f",
+    "bytes": 2128
+  },
+  {
+    "path": "output/one-sip-v4/build-fitting-demo.mjs",
+    "sha256": "e46bd5feb8601e567444764cf6900a34065d05ce7d654a8e8e8a07234e18586d",
+    "bytes": 8520
+  },
+  {
+    "path": "output/one-sip-v4/build-organize-demo.mjs",
+    "sha256": "756f442e22310e33a5a5e17f249ba24c623be2dec3dd7c9731db6ae3897e0089",
+    "bytes": 7804
+  },
+  {
+    "path": "output/one-sip-v4/edit.json",
+    "sha256": "304bcf6bba159beee61b1cf79bae691a5d894f821da69b4ad8e809aed21ccbd8",
+    "bytes": 39178
+  },
+  {
+    "path": "output/one-sip-v4/make-delivery.mjs",
+    "sha256": "8bc8695db6eb6a170b26460c41e508b651aae29d617db95f2157c81bf4042663",
+    "bytes": 1399
+  },
+  {
+    "path": "output/one-sip-v4/package.py",
+    "sha256": "a32c4247863f938c2f9ece7b53c94081c0e987e8f60a867970f99ed0689820fb",
+    "bytes": 2746
+  },
+  {
+    "path": "output/one-sip-v4/render-reel.py",
+    "sha256": "bddbf515c84ae3b385ff9ebe28321789231ce680923908a2fb7d2380244b3ed3",
+    "bytes": 5154
+  },
+  {
+    "path": "output/one-sip-v4/render.py",
+    "sha256": "6dd37d19ae98655ca94e754a23be8d0cbaf9da713bc454665f329e475fb08ba7",
+    "bytes": 6364
+  },
+  {
+    "path": "output/one-sip-v4/review.py",
+    "sha256": "caebc40c4207cce4f0edc21ab98814b961f9ea6432d6c8f3f95b7a445c9f00f7",
+    "bytes": 1899
+  },
+  {
+    "path": "output/one-sip-v4/smooth-narration.json",
+    "sha256": "16888426a64a77e0830574310855cce6d32eafa382b57f75b2642423d208b8c7",
+    "bytes": 1228
+  },
+  {
+    "path": "output/one-sip-v4/validate.mjs",
+    "sha256": "68d6066e1c1284228a912219007a2ef9cb2a50e298886a34e2c81d4bbe60c17f",
+    "bytes": 2058
+  },
+  {
+    "path": "output/one-sip-v4/verify-routes.mjs",
+    "sha256": "fa616a303ac7986638f603dda0a2b5c5b05d8601c0f3e35c744c38863c4b8328",
+    "bytes": 1229
+  },
+  {
+    "path": "output/one-sip-v4/voice.mjs",
+    "sha256": "d9975152ef21e1a737314f71e5708ec06e7662d20700de6faf1a90ddd8b3b7ca",
+    "bytes": 867
+  },
+  {
+    "path": "output/one-sip-v5/base-narration.json",
+    "sha256": "7468615c2db18c464a7edbc33f46561ed4c668f19dc55b3b29d2d37cb664a4cf",
+    "bytes": 122
+  },
+  {
+    "path": "output/one-sip-v5/edit.json",
+    "sha256": "198e1e79f28b8411ca6ff419b868af89853c4041b2a9bf515ae3128b53885dcd",
+    "bytes": 39716
+  },
+  {
+    "path": "output/one-sip-v5/make-delivery.mjs",
+    "sha256": "f879e971c772c8d9f2800a8bc2a641f35a30bb560ebcb19a540d4e8a151c6516",
+    "bytes": 1211
+  },
+  {
+    "path": "output/one-sip-v5/package.py",
+    "sha256": "d10d0f09a04ca0496d14a74a87620277a6a5d6d842476151f4d03b0226c47538",
+    "bytes": 2676
+  },
+  {
+    "path": "output/one-sip-v5/render-reel.py",
+    "sha256": "aa09251ae1f5e9eb4fd712e25bc141a2db9115aa3c0cb684a8d071342c8f10e9",
+    "bytes": 5146
+  },
+  {
+    "path": "output/one-sip-v5/render.py",
+    "sha256": "ef6074cd44473e6446b71947696b8f284d137420751158fd31b82221008a95c0",
+    "bytes": 5832
+  },
+  {
+    "path": "output/one-sip-v5/review.py",
+    "sha256": "1a6aeb24a8bf1cca76fc3b8f29b10fc6e16d62fe73e98d5ce1c24bc600ad5ee9",
+    "bytes": 1899
+  },
+  {
+    "path": "output/one-sip-v5/smooth-narration.json",
+    "sha256": "b5dd3f803bde4ac68de8980a8505064fbb4a19d504c829d578a6fdece0551704",
+    "bytes": 1341
+  },
+  {
+    "path": "output/one-sip-v5/voice.mjs",
+    "sha256": "f359043732ecf4be1231f938c9d2a3750455ec03645f027935c17afdba0ccae3",
+    "bytes": 1256
+  },
+  {
+    "path": "output/one-sip-v6/edit.json",
+    "sha256": "27d0fd4cda49e5ed78a9fe518b50c1b29f464e5f11b786701813af9e3d1c7403",
+    "bytes": 39421
+  },
+  {
+    "path": "output/one-sip-v6/fit-narration.json",
+    "sha256": "90c373595667a906f6c7221720aa438f1916b3037ac69f2e80d416b046400c5b",
+    "bytes": 2791
+  },
+  {
+    "path": "output/one-sip-v6/make-delivery.mjs",
+    "sha256": "aacac99ebccefe63fa3211637b1a1c69cf9565c2100cd3947e3b90cde8b02a8d",
+    "bytes": 1211
+  },
+  {
+    "path": "output/one-sip-v6/package.py",
+    "sha256": "c33d6fd11b5df5af12866864b6ee6feb1d04c23a438c329e627139961c4463da",
+    "bytes": 2810
+  },
+  {
+    "path": "output/one-sip-v6/render-reel.py",
+    "sha256": "c417e2ed6a52f559673e061a20f0dec5101b8a289f7d3066330f031f6d56b59a",
+    "bytes": 5251
+  },
+  {
+    "path": "output/one-sip-v6/render.py",
+    "sha256": "c42ca3f14d0c55fb0983aa8f93b98c6d9255cc4435ab44a04560b6cdc75bd941",
+    "bytes": 6120
+  },
+  {
+    "path": "output/one-sip-v6/review.py",
+    "sha256": "daa80d13f420cae0e7193a1c2c57227afa9b9d05db89a454a01af903c9393f9c",
+    "bytes": 1899
+  },
+  {
+    "path": "output/one-sip-v6/verify-routes.mjs",
+    "sha256": "70b50af9b0c3de48e9df9e0a67d68d2381fd2d7879a0a7cd3c261e4081f336d7",
+    "bytes": 1231
+  },
+  {
+    "path": "output/one-sip-v6/voice.mjs",
+    "sha256": "3886f1a15c447ae0bde6cd67fb3a987b5071ae51145f42c572af6a418cf31572",
+    "bytes": 832
+  },
+  {
+    "path": "output/one-sip-v7/assembly-narration.json",
+    "sha256": "50fee7f6a23837918b9de19798d8480d2de309d11d3d1795aa7057f5b72949f7",
+    "bytes": 246
+  },
+  {
+    "path": "output/one-sip-v7/edit.json",
+    "sha256": "c53fa8c748964831dfcb6fa13c6505355f5238ccf12d6fcbd009da1d636e5ff4",
+    "bytes": 40582
+  },
+  {
+    "path": "output/one-sip-v7/package.py",
+    "sha256": "31b048451848136fafc498882900a56b53209f0b8f4f4232a0f8348df8ea78cf",
+    "bytes": 3106
+  },
+  {
+    "path": "output/one-sip-v7/record.mjs",
+    "sha256": "0acc5d9cf8537fa126bc7d06667b2e482846937d19ae37cb84958a966716390c",
+    "bytes": 1067
+  },
+  {
+    "path": "output/one-sip-v7/render-reel.py",
+    "sha256": "8a3b7aade78a816e30f882a6e0a32e0f8b4832ddfa145647cf1f10bff534db83",
+    "bytes": 5457
+  },
+  {
+    "path": "output/one-sip-v7/render.py",
+    "sha256": "6682e48c0f66347224a2b9b8d94a932db4d409b8e88c1d7a7668f1607dfdf445",
+    "bytes": 5281
+  },
+  {
+    "path": "output/one-sip-v7/review.py",
+    "sha256": "d739d8ab779b32dd41642e42a63c7851fb9583268a9676b8173e744441e5b2c8",
+    "bytes": 1899
+  },
+  {
+    "path": "output/one-sip-v7/verify-portable.mjs",
+    "sha256": "d7a94d110a36f9f6cc7cf63658966e85c9a1e43e527459488db52ac3d7178044",
+    "bytes": 456
+  },
+  {
+    "path": "output/one-sip-v7/voice.mjs",
+    "sha256": "60640462c7c9d9308fad59ef93ffc943a2fc9962d4d53743f18eec1431fb3942",
+    "bytes": 847
+  },
+  {
+    "path": "output/one-sip-v8/edit.json",
+    "sha256": "a4442a49d9b9e5bc7eb4242958eacbc253b92f2b56235b23956d02f735c3f674",
+    "bytes": 40856
+  },
+  {
+    "path": "output/one-sip-v8/native-narration.json",
+    "sha256": "6aabf0b2eb9e9778dd58bfe0c2c8e139050617b15350f6dc7f3936ae3267d9b5",
+    "bytes": 385
+  },
+  {
+    "path": "output/one-sip-v8/package.py",
+    "sha256": "0511a95bb8c709690e548378a440745f7d4210947197e057d402d5b4f69f2a56",
+    "bytes": 3001
+  },
+  {
+    "path": "output/one-sip-v8/render-reel.py",
+    "sha256": "f88d646504186b6206d477e4f917bdb54716d5eb2fc380728d30e723859d4892",
+    "bytes": 5447
+  },
+  {
+    "path": "output/one-sip-v8/render.py",
+    "sha256": "8dcebf473f3920794aa49a0f5436d5f2a5ee184e57cd716fe2e114a31b0dcd02",
+    "bytes": 5486
+  },
+  {
+    "path": "output/one-sip-v8/review.py",
+    "sha256": "94b957276d9ff1db3b575996ac35bba9daaacd83bf32ab5b93f5d50f8b5b6d60",
+    "bytes": 1899
+  },
+  {
+    "path": "output/one-sip-v8/voice.mjs",
+    "sha256": "0a28198d48e3993e689c62c6741a85992f15f9782ba4a0b50483fcca47499546",
+    "bytes": 977
+  },
+  {
+    "path": "output/one-sip-v9/build-organize-demo.mjs",
+    "sha256": "107fcfc73cd74a9a67e4aec58b50f711d25c677f91e85563cf5861ce64653357",
+    "bytes": 7833
+  },
+  {
+    "path": "output/one-sip-v9/edit.json",
+    "sha256": "7f9f6414d238ac79a94aeaf0d717220c14c5c8f84f9dd2dd5a2f65e4b510f152",
+    "bytes": 40753
+  },
+  {
+    "path": "output/one-sip-v9/fit-narration.json",
+    "sha256": "dd3db223d87c937392a0449dfb61f44c593ce69e4cd09406b5d4b81b0a481d4c",
+    "bytes": 2855
+  },
+  {
+    "path": "output/one-sip-v9/make-delivery.mjs",
+    "sha256": "39081375f10ab16142f1c602900358073847dc25e892a2322ba39233fe2714bf",
+    "bytes": 1211
+  },
+  {
+    "path": "output/one-sip-v9/package.py",
+    "sha256": "29ca0b95cc8136f615d3f01c78ca7c2839212d68183cab3c6a003c08c0f7f9b9",
+    "bytes": 3182
+  },
+  {
+    "path": "output/one-sip-v9/render-reel.py",
+    "sha256": "500bb4bd0507f0647aeb955f38228f236b2a9ed9584b847cbaf485486ec189ab",
+    "bytes": 5447
+  },
+  {
+    "path": "output/one-sip-v9/render.py",
+    "sha256": "d34706a8c3474db76d906580223417e5ae43327afb128b0bc9e2c0ddf2c12aa1",
+    "bytes": 5957
+  },
+  {
+    "path": "output/one-sip-v9/review.py",
+    "sha256": "24457fb29486dba5e21421d2ea3e852c2d4ecee3906f76b29838d741e2596a96",
+    "bytes": 1899
+  },
+  {
+    "path": "output/one-sip-v9/validate-fixed.mjs",
+    "sha256": "3742608df40398aa5265ba93dc43a57336cec2f9c3d7fd2b6dd94a0b82bddf38",
+    "bytes": 1773
+  },
+  {
+    "path": "output/one-sip-v9/verify-routes.mjs",
+    "sha256": "4e8a18479b1639d9ffec23c1a19f8d81fc09bb769a7098e2d62ad937c57410dc",
+    "bytes": 1243
+  },
+  {
+    "path": "output/one-sip-v9/voice.mjs",
+    "sha256": "6b5519bd6abaa1165950595379132f758407c4310ef6427f6f8511216719a97f",
+    "bytes": 751
+  },
+  {
+    "path": "output/one-sip-video/edit.json",
+    "sha256": "f566282466367be2ab31b02f552cf38dcdff2c87b8719a8321cf64986089c883",
+    "bytes": 20754
+  },
+  {
+    "path": "output/one-sip-video/export-dxf.mjs",
+    "sha256": "a51415b57bff73a63157a92d9e90b290b8c0198c44540b7dbb6f27273d2c043f",
+    "bytes": 1179
+  },
+  {
+    "path": "output/one-sip-video/extras-narration.json",
+    "sha256": "4257d649a91e595f2206e18860e30b1d8f85b7cc79d856d549c6acb9ca93ce67",
+    "bytes": 1191
+  },
+  {
+    "path": "output/one-sip-video/inspect.mjs",
+    "sha256": "3c4e8989f8924d4f13035e0525150ba176431b6faaab8e91b3a1dcab4240f07d",
+    "bytes": 1014
+  },
+  {
+    "path": "output/one-sip-video/narration.json",
+    "sha256": "305c0911f09664d8f94e7019e901b31a154f8b0ce6a70e1b53ff6f76f9dedcac",
+    "bytes": 4679
+  },
+  {
+    "path": "output/one-sip-video/package.py",
+    "sha256": "3d0b89a38004135e225fb0dab71607c38afcb11398d8ef5e495bfcd02ac0c38b",
+    "bytes": 4320
+  },
+  {
+    "path": "output/one-sip-video/prepare.mjs",
+    "sha256": "f484ab9537be718d919853f72a048e714b85132a1154f799a3425bb8de7b19c6",
+    "bytes": 6374
+  },
+  {
+    "path": "output/one-sip-video/render-reel.py",
+    "sha256": "2e1e270c891a69aa81781b9b20abaa6b1bb0e401ef2b91125b604650c5dd8447",
+    "bytes": 4523
+  },
+  {
+    "path": "output/one-sip-video/render.py",
+    "sha256": "31017beb1476eb3a1b794edfa12e7edaae2d4131f2c2ee1ed5f4310f20f7eaff",
+    "bytes": 6836
+  },
+  {
+    "path": "output/one-sip-video/review.py",
+    "sha256": "8889d8b3365ee28f18b965d5a521012b4231fbd3dec24e9af3254e4e91cdcaf6",
+    "bytes": 1305
+  },
+  {
+    "path": "output/one-sip-video/update-cover-fast.py",
+    "sha256": "41e4ca26c0976b9f33ef065247541e4fd984db4fc6cfe4bc62573de4a1398398",
+    "bytes": 1854
+  },
+  {
+    "path": "output/one-sip-video/update-cover.py",
+    "sha256": "eb226747e0e6cff03d161e92a02a03da6a8a62db8f1e3d8aa913475ec65d1b8b",
+    "bytes": 1551
+  },
+  {
+    "path": "output/one-sip-video/voice-extras.mjs",
+    "sha256": "47d5611ecfede82b4296d07344074136de18aaa74ea7bac9cde569e09b927aca",
+    "bytes": 954
+  },
+  {
+    "path": "output/one-sip-video/voice-pin.mjs",
+    "sha256": "a0a2693fed0e3e6dd9e084ae0dda0d3cd40bcbb4d973cd7fec532709f5ae7e91",
+    "bytes": 827
+  },
+  {
+    "path": "output/one-sip-video/voice-route.mjs",
+    "sha256": "5fe86838bebb3804c731bea071e4ab5b1168000df730095c94e46832712058fd",
+    "bytes": 808
+  },
+  {
+    "path": "output/one-sip-video/voice.mjs",
+    "sha256": "7b2b6833463254f8c5e0f263f05910b2523f55831f5e94270db17a637bb8e903",
+    "bytes": 1443
+  }
+]

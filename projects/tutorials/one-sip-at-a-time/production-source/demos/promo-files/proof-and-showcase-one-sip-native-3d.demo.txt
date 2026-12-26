@@ -1,0 +1,22 @@
+name: proof-and-showcase-one-sip-native-3d
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-v6/assembly.foamcut via "Load Project"
+Click "Open panels"
+Subtitle 100ms "See the complete design · FoamCut 3D Preview" spoken "Before separating the pieces, open the panels on the right and find Three D Preview. This is FoamCut's own preview of the assembled drawing. Drag inside the preview to rotate it and see the foam depth. You can also open it full screen for a closer look."
+Set "Foam depth" to "0.75"
+Press Tab
+Set "Show person for scale" to "false"
+Click "Foam ▼"
+Click "Solid"
+Scroll "3D Preview" to bottom
+Wait 4s
+Screenshot coffee-native-3d-panel
+Click "Open 3D preview fullscreen"
+Wait 3s
+Drag canvas from 720 420 to 790 445
+Wait 3s
+Screenshot coffee-native-3d-fullscreen
+Wait 5s

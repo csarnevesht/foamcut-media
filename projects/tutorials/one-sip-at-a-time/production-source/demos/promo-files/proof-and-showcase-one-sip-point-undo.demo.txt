@@ -1,0 +1,27 @@
+name: proof-and-showcase-one-sip-point-undo
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-v2/drawn-and-refined-base.foamcut via "Load Project"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Click "Disable all snapping"
+Click "Select shapes"
+Click contour 0
+Click "Show extra shape controls"
+Zoom to 65
+Pan to 8 -2
+Subtitle 100ms "Points · Try an edit, then Undo" spoken "Click Points to reveal editable points. Drag this point and watch the outline change. Let's undo our experiment: open Edit, then Undo. Undo restores the previous shape. Hide Points and turn off the extra shape buttons while we continue."
+Click "Show editing points"
+Wait 2s
+Drag world from 12.693626874473457 -4.0108 to 12.693626874473457 -4.6
+Wait 3s
+Screenshot point-experiment
+Click "Edit"
+Click "Undo"
+Wait 2s
+Click "Hide editing points"
+Click "Hide extra shape controls"
+Wait 1s
+Screenshot point-restored

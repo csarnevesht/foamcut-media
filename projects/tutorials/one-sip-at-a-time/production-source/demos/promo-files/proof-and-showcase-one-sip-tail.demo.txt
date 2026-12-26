@@ -1,0 +1,160 @@
+name: proof-and-showcase-one-sip-tail
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-video/base.foamcut via "Load Project"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Subtitle 100ms "Quick Trace · A simple heart silhouette" spoken "For the heart, start with a clear black silhouette. File, Import brings in the image. Set its width, then place it. The image is a reference; Quick Trace will create the editable cutting outline."
+Click "File"
+Upload output/one-sip-video/heart-trace.png via "Import"
+Wait for "Size image for tracing"
+Set "Width (inch)" to "3"
+Click "Place image"
+Wait 1s
+Click "Fit drawing in view"
+Click "Close drafting tools"
+Click testid "toolbar-trace"
+Click "Quick Trace"
+Wait 5s
+Click "Hide original image: heart-trace.png"
+Click "Open drafting tools"
+Click "Select shapes"
+Click "Fit drawing in view"
+Screenshot coffee-traced-heart
+Subtitle 100ms "Text · Choose a bold, readable font" spoken "Place Text turns words into outlines. Type One Sip, choose a bold font, and set the letter size. Click Place On Canvas, then click where the words belong. Use generous strokes for small foam letters."
+Click "Place text"
+Wait for "Add Text"
+Fill "ONE SIP" into "Text"
+Click "Font preset"
+Click "Impact"
+Set "Font Size (in)" to "1"
+Click "Place On Canvas"
+Click canvas 700 420
+Wait 1s
+Press Escape
+Click "Select shapes"
+Click "Fit drawing in view"
+Screenshot coffee-text-demo
+Subtitle 100ms "Open the complete prepared design" spoken "Here is the complete prepared design, with rounded lettering that matches our concept. The mug, handle, steam, large heart, and base are separate pieces. The face and coffee can be painted or added as thin foam details. The little heart beside Los Gatos will be red."
+Click "File"
+Upload output/one-sip-video/assembly.foamcut via "Load Project"
+Wait 1s
+Click "Select shapes"
+Click "Fit drawing in view"
+Wait 5s
+Screenshot coffee-complete-assembly
+Subtitle 100ms "Inspect the handle opening" spoken "Notice the handle opening and the holes inside the letters. Those are inner contours, not extra solid pieces. Keep them with their outer shapes when generating a cutting path. Our included projects retain those relationships."
+Click contour id "handle"
+Click "Show extra shape controls"
+Click testid "selection-zoom-shape"
+Wait 3s
+Screenshot coffee-handle-hole
+Click "Hide extra shape controls"
+Click "Clear selection"
+Click "Fit drawing in view"
+Subtitle 100ms "Separate the parts before generating paths" spoken "The assembled view helps us see the design. For cutting, load the separated layout. Overlapping assembly pieces now have space between them. Select a material group to generate its route, rather than cutting the whole layered picture at once."
+Click "File"
+Upload output/one-sip-video/cutting.foamcut via "Load Project"
+Wait 1s
+Click "Select shapes"
+Click "Fit drawing in view"
+Wait 3s
+Screenshot coffee-separated-layout
+Subtitle 100ms "1 · Base · Generate Path → Classic" spoken "First select just the base. Generate Path, then Classic, creates its cutting route. Check the red line and direction markers. This is the machine's route, so inspect it before downloading."
+Click contour id "base"
+Spotlight "Generate Path"
+Click "Generate Path"
+Click "Classic"
+Wait 4s
+Screenshot coffee-base-route
+Subtitle 100ms "Download G-code · Save the editable route too" spoken "Download saves the current cutting program as G code for your machine. Give this job a useful name. Then choose File, Save Project to keep the full editable design and this active route. Save both before clearing the preview."
+Click "Clear selection"
+Click "Open panels"
+Fill "01-coffee-base" into "File name"
+Click "Close panels"
+Spotlight "Download G-code"
+Click "Download G-code"
+Wait 1s
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "2 · Mug, handle and steam · Cream pieces" spoken "Next select the cream group: mug, handle, and both steam curls. Their grouping lets us select them together. Generate the route, download its G code, and save its FoamCut project before moving on."
+Click "Select shapes"
+Click contour id "mug"
+Click "Generate Path"
+Click "Classic"
+Wait 4s
+Screenshot coffee-cream-route
+Click "Clear selection"
+Click "Open panels"
+Fill "02-coffee-cream" into "File name"
+Click "Close panels"
+Click "Download G-code"
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "3 · Coral heart and cheeks" spoken "Select the coral group for the large heart and cheeks. The cheeks can also be painted onto the mug. This saved route keeps the coral foam pieces together."
+Click "Select shapes"
+Click contour id "big-heart"
+Click "Generate Path"
+Click "Classic"
+Wait 3s
+Screenshot coffee-coral-route
+Click "Clear selection"
+Click "Open panels"
+Fill "03-coffee-coral" into "File name"
+Click "Close panels"
+Click "Download G-code"
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "4 · All lettering · Keep the inner contours" spoken "Select the lettering group. All three lines are included: One Sip, At a Time, and Los Gatos. Generate their route together, including the letter openings. Download the program and save its project."
+Click "Select shapes"
+Click contour id "text-0-0"
+Click "Generate Path"
+Click "Classic"
+Wait 5s
+Screenshot coffee-letters-route
+Click "Clear selection"
+Click "Open panels"
+Fill "04-coffee-lettering" into "File name"
+Click "Close panels"
+Click "Download G-code"
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "5 · Optional surface details" spoken "The last group holds the coffee, face, and little heart. Cut these from thin foam and paint each color, or use their outlines as painting references. Save this route separately so it is easy to find later."
+Click "Select shapes"
+Click contour id "red-heart"
+Click "Generate Path"
+Click "Classic"
+Wait 4s
+Screenshot coffee-details-route
+Click "Clear selection"
+Click "Open panels"
+Fill "05-coffee-details" into "File name"
+Click "Close panels"
+Click "Download G-code"
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "Reopen a project to return to its route" spoken "The G code file is for the cutting machine. The FoamCut file is your editable project. To revisit an earlier generated route, open its saved project. Here is the base route again."
+Click "File"
+Upload demos/results/proof-and-showcase-one-sip-tail-demo-chromium-coffee-tail-v1/downloads/01-coffee-base.foamcut via "Load Project"
+Wait 2s
+Screenshot coffee-restored-route
+Subtitle 100ms "Cut separate pieces · Paint · Assemble" spoken "After cutting, paint the pieces and assemble them in layers: coral heart behind the smiling cream mug, steam above, and cream words on the caramel base. Add the small red heart beside Los Gatos. One sip at a time. Made with FoamCut Drafting Tools."
+Click "File"
+Upload output/one-sip-video/assembly.foamcut via "Load Project"
+Click "Select shapes"
+Click "Fit drawing in view"
+Wait 4s
+Screenshot coffee-final-layout
+Wait 1s

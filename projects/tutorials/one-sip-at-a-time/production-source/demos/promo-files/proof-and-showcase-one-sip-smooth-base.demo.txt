@@ -1,0 +1,68 @@
+name: proof-and-showcase-one-sip-smooth-base
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-v3/drawn-and-refined-base.foamcut via "Load Project"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Click "Disable all snapping"
+Set "Move and edit points snap to shape" to "false"
+Press Tab
+Click "Select shapes"
+Click contour 0
+Click "Show extra shape controls"
+Click "Show editing points"
+Zoom to 80
+Pan to 8 -2
+Subtitle 100ms "Clean up the shoulders · Fewer points, smoother curves" spoken "There are two extra points in these shoulders. They create a second change of direction before the flat top. Click each extra point and choose Delete point. This removes only that anchor, keeping the outline closed. Fewer points give us one clean curve on each side."
+Screenshot base-top-before
+Click selected vertex handle 4
+Click "Delete point"
+Wait 2s
+Zoom to 80
+Pan to 8 -2
+Click selected vertex handle 1
+Click "Delete point"
+Wait 2s
+Subtitle 100ms "Left shoulder · Make the curve meet the flat top horizontally" spoken "Open Edit Trace for direct curve-handle editing. It works on drawn outlines too. Click the point where the left curve meets the flat top. The small handle controls the curve direction. Choose Horizontal in Direction, then drag that handle left. Horizontal keeps it level with the point, so the curve flows into the flat edge without a kink. The top itself stays straight."
+Click "Close drafting tools"
+Click testid "toolbar-edit-trace"
+Zoom to 80
+Pan to 8 -2
+Click selected vertex handle 1
+Zoom to 220
+Pan to 4 -3.65
+Click "Direction: Free"
+Click "Horizontal"
+Drag bezier handle 1 in to -0.6 0
+Wait 3s
+Screenshot base-left-tangent
+Subtitle 100ms "Right shoulder · Match the tangent and inspect the finished base" spoken "Click Done to keep the left adjustment. Clear the selection, select the base again, and reopen Edit Trace for the right shoulder. Click the point at the end of the flat top. Curve point gives it independent handles. Keep the handle along the top flat, and drag the shoulder handle right. Both handles now meet the straight edge horizontally. Return Direction to Free and click Done to keep the Edit Trace changes. Escape clears the selection so we can inspect the outline. The shoulders are smoother, and the flat top, standing edge, and overall dimensions are preserved."
+Click testid "edit-trace-done"
+Press Escape
+Zoom to 80
+Pan to 8 -2
+Click contour id "c_1"
+Click testid "toolbar-edit-trace"
+Zoom to 220
+Pan to 13.2 -3.65
+Click selected vertex handle 2
+Click testid "edit-trace-curve"
+Zoom to 240
+Pan to 13.2 -3.65
+Drag bezier handle 2 out to 0.6 0
+Wait 3s
+Screenshot base-right-tangent
+Click "Direction: Horizontal"
+Click "Free"
+Click testid "edit-trace-done"
+Click "Open drafting tools"
+Press Escape
+Zoom to 80
+Pan to 8 -2
+Wait 3s
+Screenshot base-smooth-finished
+Click "File"
+Click "Save Project"
+Wait 1s

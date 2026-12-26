@@ -1,0 +1,4 @@
+import fs from'node:fs';import{synthesizeSpeechClip}from'../../demos/scripts/tts.mjs';
+process.env.PW_TTS_VOICE_ID='xt1AC3mKnyqJYvD3KK90';process.env.ELEVENLABS_STABILITY='0.5';process.env.ELEVENLABS_SIMILARITY_BOOST='0.75';for(const k of['ELEVENLABS_STYLE','ELEVENLABS_SPEED','ELEVENLABS_USE_SPEAKER_BOOST'])delete process.env[k];
+const f='output/one-sip-video/narration.json';const data=JSON.parse(fs.readFileSync(f));data.tutorial[12]=data.tutorial[12].replace('Check the red line and direction markers.','Check the cutting line and green direction markers.');fs.writeFileSync(f,JSON.stringify(data,null,2));
+await synthesizeSpeechClip({text:data.tutorial[12],outputPath:'output/one-sip-video/audio/full-12-revised.mp3',provider:'elevenlabs',voice:'Talia - Warm Confident Narrator',modelId:'eleven_v4'});

@@ -1,0 +1,85 @@
+name: proof-and-showcase-one-sip-base-refine
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Click "Disable all snapping"
+Subtitle 100ms "Draw the base we will actually keep" spoken "Start with B spline and draw a broad, rounded base. We will refine this outline and keep it for the rest of the project."
+Click "Draw B-spline"
+Zoom to 65
+Pan to 8 -3
+Click world 3 -3
+Drag "Move spline zoom controls" by 450 -150
+Click world 3.4 -3.6
+Click world 4.3 -3.8
+Click world 11.9 -3.8
+Click world 12.9 -3.6
+Click world 13.4 -3
+Click world 13.4 -1.2
+Click world 12.7 -0.45
+Click world 4 -0.45
+Click world 3 -1.2
+Click "Close Shape (C)"
+Press Escape
+Click "Select shapes"
+Click contour 0
+Click "Show extra shape controls"
+Click testid "selection-zoom-shape"
+Click "Show editing points"
+Wait 2s
+Screenshot base-before-refine
+Subtitle 100ms "Refine the shoulders and lower corners" spoken "The first curve is only the starting shape. Turn on Points and move the upper shoulders outward. Move the lower points down and apart for a wider, steadier foot. These edits change the base itself, and we will keep them."
+Drag world from 5.415384615384615 -3.769791666666667 to 4.2 -4
+Wait 1s
+Drag world from 10.8 -3.7697916666666664 to 12.3 -4
+Wait 1s
+Drag world from 11.364102564102565 -0.5877403846153846 to 12.6 -0.2
+Wait 1s
+Drag world from 5.276923076923077 -0.5877403846153847 to 3.7 -0.2
+Wait 2s
+Screenshot base-points-refined
+Subtitle 100ms "Smooth the edited corners" spoken "After moving points, use Smooth point to reset their curve handles. This prevents a pinched corner. Select each shoulder and lower corner point and smooth it before straightening the long spans."
+Click selected vertex handle 2
+Click "Smooth point"
+Click selected vertex handle 3
+Click "Smooth point"
+Click selected vertex handle 7
+Click "Smooth point"
+Click selected vertex handle 8
+Click "Smooth point"
+Subtitle 100ms "Straighten only the top span" spoken "Select section edits part of an outline. Click the two upper endpoints, then Straighten. Only the span between those points becomes straight; the rounded ends stay curved."
+Zoom to 60
+Pan to 8 -2
+Click "Select section"
+Click selected vertex handle 2
+Zoom to 60
+Pan to 8 -2
+Click selected vertex handle 3
+Click "Straighten"
+Wait 2s
+Screenshot base-top-flat
+Subtitle 100ms "Make the bottom flat so the display can stand" spoken "Now select the two lower endpoints and straighten that span too. A flat bottom gives the finished display a stable standing edge, while the corners remain soft."
+Zoom to 60
+Pan to 8 -2
+Click "Select section"
+Click selected vertex handle 7
+Zoom to 60
+Pan to 8 -2
+Click selected vertex handle 8
+Click "Straighten"
+Wait 2s
+Screenshot base-bottom-flat
+Click "Hide editing points"
+Subtitle 100ms "Set the final size · 10.8 by 3.8 inches" spoken "Use the width and height fields for the final proportions. Unlock the little padlock so you can set them independently: ten point eight inches wide and three point eight inches high. The lock normally keeps the proportions together. We keep this edited base for the whole design."
+Click "Unlock aspect ratio"
+Set "Sign width" to "10.8"
+Press Tab
+Set "Sign height" to "3.8"
+Press Tab
+Wait 2s
+Screenshot base-final-dimensions
+Click "Hide extra shape controls"
+Click "File"
+Click "Save Project"
+Wait 1s

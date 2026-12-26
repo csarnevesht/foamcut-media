@@ -1,0 +1,39 @@
+name: proof-and-showcase-one-sip-smooth-base-lessons
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-v4/drawn-and-refined-base.foamcut via "Load Project"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Subtitle 100ms "Quick Trace · A simple heart silhouette" spoken "For the heart, start with a clear black silhouette. File, Import brings in the image. Set its width, then place it. The image is a reference; Quick Trace will create the editable cutting outline."
+Click "File"
+Upload output/one-sip-video/heart-trace.png via "Import"
+Wait for "Size image for tracing"
+Set "Width (inch)" to "3"
+Click "Place image"
+Wait 1s
+Click "Fit drawing in view"
+Click "Close drafting tools"
+Click testid "toolbar-trace"
+Click "Quick Trace"
+Wait 5s
+Click "Hide original image: heart-trace.png"
+Click "Open drafting tools"
+Click "Select shapes"
+Click "Fit drawing in view"
+Screenshot coffee-traced-heart
+Subtitle 100ms "Text · Choose a bold, readable font" spoken "Place Text turns words into outlines. Type One Sip, choose a bold font, and set the letter size. Click Place On Canvas, then click where the words belong. Use generous strokes for small foam letters."
+Click "Place text"
+Wait for "Add Text"
+Fill "ONE SIP" into "Text"
+Click "Font preset"
+Click "Impact"
+Set "Font Size (in)" to "1"
+Click "Place On Canvas"
+Click canvas 700 420
+Wait 1s
+Press Escape
+Click "Select shapes"
+Click "Fit drawing in view"
+Screenshot coffee-text-demo

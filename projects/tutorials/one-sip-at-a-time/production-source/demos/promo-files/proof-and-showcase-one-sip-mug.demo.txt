@@ -1,0 +1,54 @@
+name: proof-and-showcase-one-sip-mug
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Subtitle 100ms "Mug body · Smooth sides and a broad bottom" spoken "The mug uses the same B spline technique. Click around a broad cup outline, rounding the lower corners. Close Shape finishes the solid piece. Draw the handle separately so it can sit behind the mug after cutting."
+Click "Draw B-spline"
+Zoom to 45
+Pan to 9 -8
+Click world 4 -9
+Drag "Move spline zoom controls" by 450 -150
+Click world 5 -9.3
+Click world 9 -9.3
+Click world 10 -9
+Click world 9.8 -5
+Click world 9.3 -4.5
+Click world 5 -4.5
+Click world 4.3 -5
+Click "Close Shape (C)"
+Press Escape
+Wait 2s
+Screenshot coffee-mug-drawn
+Subtitle 100ms "Handle · Two nested circles make an opening" spoken "Circle starts with a center point, then a point on the rim. The pin at the top left keeps a supported command active, so you can repeat it without choosing it again. Turn the pin on for both circles, then turn it off. Make a large circle for the handle, then a smaller circle inside it for the opening. You can use ellipses for a taller handle, as in our prepared design."
+Hover "Draw circle"
+Wait 7s
+Spotlight "Pin commands"
+Click "Pin commands"
+Click "Draw circle"
+Click world 13 -7
+Click world 14.5 -7
+Wait 1s
+Click world 13 -7
+Click world 13.85 -7
+Press Escape
+Click "Unpin commands"
+Wait 2s
+Screenshot coffee-handle-drawn
+Subtitle 100ms "Steam · Draw a closed ribbon, not a single line" spoken "For steam, draw a wide curved ribbon with B spline, then close it. A closed outline gives the foam real width. Keep the tips sturdy. Our finished design uses two separate curls."
+Click "Draw B-spline"
+Click world 6 -10
+Click world 5.5 -10.7
+Click world 6 -11.5
+Click world 7 -12
+Click world 7 -12.5
+Click world 7.5 -12.6
+Click world 8 -12
+Click world 7.4 -11.3
+Click world 6.4 -11
+Click world 6.2 -10
+Click "Close Shape (C)"
+Press Escape
+Wait 3s
+Screenshot coffee-steam-drawn

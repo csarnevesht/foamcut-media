@@ -1,0 +1,180 @@
+name: proof-and-showcase-one-sip-connect-auto-fitted
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-v10/working-assembly.foamcut via "Load Project"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Click "Disable all snapping"
+Set "Move and edit points snap to shape" to "false"
+Press Tab
+Subtitle 100ms "Keep the edited base · Fit the other outlines" spoken "Here are the cup, heart, steam, face, and lettering outlines with the base we just drew and refined. We are keeping that same base. Before organizing the cutting layout, let us fit the handle and heart to the cup."
+Click "Select shapes"
+Click "Fit drawing in view"
+Wait 3s
+Screenshot fitted-start
+Subtitle 100ms "Move the paired handle into clear space" spoken "The two handle outlines belong together. Select the pair and move it into clear space. Working beside the assembled design makes it easier to see which edges we are keeping."
+Click contour id "handle"
+Zoom to 30
+Pan to 17.2173 -7.0108
+Drag world from 13.7173 -6.5108 to 29.7173 -6.5108
+Click "Clear selection"
+Subtitle 100ms "Copy the cup outline as the fitting guide" spoken "Select the cup and duplicate it with Command D on Mac, or Control D on Windows. The Center X and Y fields at the bottom move the selected shape by its center. Use them to position this copy precisely over the handle. The original cup stays in place. This copy gives us the exact fitting edge."
+Click contour id "mug"
+Press ControlOrMeta+d
+Set "Selected shape center X" to "24.3173"
+Press Tab
+Set "Selected shape center Y" to "6.42955"
+Press Tab
+Click "Clear selection"
+Zoom to 80
+Pan to 26.2173 -6.5108
+Wait 2s
+Screenshot handle-guide
+Subtitle 100ms "Pin Section Delete · D is the hotkey" spoken "The pin is at the top left. Turn it on to keep a supported command active for repeated edits. D is the hotkey for Section Delete. A hotkey is a keyboard shortcut. Draw a box around the unwanted parts of the copy and the hidden handle edges."
+Spotlight "Pin commands"
+Click "Pin commands"
+Press D
+Click world 21.1173 -9.1108
+Click world 26.6673 -3.7108
+Wait 1s
+Zoom to 350
+Pan to 27.0673 -6.7108
+Click world 26.9173 -6.8608
+Click world 26.9973 -6.4608
+Wait 1s
+Click world 26.9973 -6.8608
+Click world 27.1173 -6.5108
+Wait 1s
+Press Escape
+Wait 2s
+Screenshot handle-deleted
+Subtitle 100ms "Trim Two Lines · Shift + E" spoken "Shift E is the shortcut for Trim Two Lines. Despite its name, it can join these curved edges too. Turn off Trim shorter end and Picked segments only, so our clicks choose the sides to keep across the whole paths. Click the retained handle edge, then the matching cup guide. Work around both ends of the handle. The pin keeps the tool ready for each next pair."
+Press Shift+E
+Set "Trim shorter end" to "false"
+Set "Picked segments only" to "false"
+Press Tab
+Zoom to 250
+Pan to 27.2173 -7.9108
+Click world 27.348172247344 -8.569153434735
+Wait 1s
+Click world 27.200655211531 -8.349107769156
+Wait 2s
+Zoom to 250
+Pan to 27.2173 -7.9108
+Click world 27.094750152252 -7.320315764732
+Wait 1s
+Click world 27.13698720205 -7.309547685726
+Wait 2s
+Zoom to 250
+Pan to 27.2173 -5.5108
+Click world 27.009145871123 -6.09860018712
+Wait 1s
+Click world 26.968847735062 -6.097263712033
+Wait 2s
+Zoom to 250
+Pan to 27.2173 -5.5108
+Click world 26.923984632889 -4.744357904
+Wait 1s
+Click world 26.849782929042 -4.997739717537
+Wait 2s
+Press Escape
+Click "Unpin commands"
+Click "Select shapes"
+Zoom to 140
+Pan to 27.9173 -6.5108
+Click world 29.7173 -6.5108
+Subtitle 100ms "Connect the fitted handle endpoints" spoken "The ends now meet. Keep only the handle selected. Use Search in the drafting toolbar, type connect, choose Connect and Join, then Connect Pieces. For one open outline, the dashed preview shows how its two ends will connect. Auto is on by default. It measures the gap for this outline, so there is no gap value to enter. Check the preview and click Done to close the outline. Touching ends become one point, keeping the surrounding curves. The handle is one C-shaped piece; its opening will be completed by the cup. Leave it here while we fit the heart."
+Click "Search FoamCut tools"
+Fill "connect" into "Search FoamCut tools"
+Click "Connect & Join, Modify"
+Click "Connect Pieces"
+Wait 3s
+Screenshot connect-auto-ready
+Click "Done"
+Wait 1s
+Press Escape
+Click "Select shapes"
+Wait 2s
+Screenshot handle-fitted
+Zoom to 30
+Pan to 17.2173 -7.0108
+Subtitle 100ms "Fit the heart to the same cup" spoken "Now move the heart below the design, and bring down a fresh copy of the cup. We will remove the heart edge that would otherwise overlap the cup. Its visible shape stays the same when the two pieces are brought together."
+Click contour id "big-heart"
+Zoom to 30
+Pan to 8.2173 -13.0108
+Drag world from 1.2173 -8.0108 to 1.2173 -23.0108
+Click "Clear selection"
+Click contour id "mug"
+Press ControlOrMeta+d
+Set "Selected shape center X" to "8.3173"
+Press Tab
+Set "Selected shape center Y" to "21.42955"
+Press Tab
+Click "Clear selection"
+Zoom to 80
+Pan to 6.2173 -21.5108
+Subtitle 100ms "Delete the hidden heart edge" spoken "Pin Section Delete again. First remove the unused side of the cup copy. Then open the heart along the hidden edge. Keep the cup edge that will form the new fitted boundary."
+Click "Pin commands"
+Press D
+Click world 7.6173 -24.1108
+Click world 11.4173 -18.8108
+Wait 1s
+Click world 6.857786396224 -21.590563120713
+Click world 7.017786396224 -21.430563120713
+Wait 1s
+Press Escape
+Wait 2s
+Screenshot heart-deleted
+Subtitle 100ms "Join both heart intersections with Shift + E" spoken "Press Shift E. At each end, pick the heart edge we are keeping and the cup guide beside it. These two joins replace the hidden overlap with the cup contour. Take your time selecting the retained sides. Then turn off the pin and select only the fitted heart. Search for connect again, choose Connect and Join, then Connect Pieces, keep Auto on, check the endpoint preview, and click Done to close this outline too."
+Press Shift+E
+Set "Trim shorter end" to "false"
+Set "Picked segments only" to "false"
+Press Tab
+Zoom to 140
+Pan to 6.5173 -21.5108
+Click world 7.386890558068 -23.97556544982
+Wait 1s
+Click world 7.258104418511 -23.819216885775
+Wait 2s
+Click world 5.600478607436 -19.348456064814
+Wait 1s
+Click world 5.615049906877 -19.61385611404
+Wait 2s
+Press Escape
+Click "Unpin commands"
+Click "Select shapes"
+Click world 1.2173 -23.0108
+Wait 1s
+Click "Search FoamCut tools"
+Fill "connect" into "Search FoamCut tools"
+Click "Connect & Join, Modify"
+Click "Connect Pieces"
+Wait 3s
+Screenshot connect-auto-ready
+Click "Done"
+Wait 1s
+Press Escape
+Click "Select shapes"
+Wait 2s
+Screenshot heart-fitted
+Click contour id "big-heart"
+Zoom to 30
+Pan to 8.2173 -13.0108
+Drag world from 1.2173 -23.0108 to 1.2173 -8.0108
+Click "Clear selection"
+Click "Fit drawing in view"
+Subtitle 100ms "Inspect the fit before separating the pieces" spoken "Bring the fitted heart and handle back to the cup. Their new edges follow the cup exactly. The base is still the edited shape we created at the start. Now we can organize the separate foam pieces for cutting."
+Click contour id "handle"
+Set "Selected shape center X" to "12.267950425617"
+Press Tab
+Set "Selected shape center Y" to "6.5108"
+Press Tab
+Click "Clear selection"
+Click "Fit drawing in view"
+Wait 3s
+Screenshot fitted-assembly
+Click "File"
+Click "Save Project"
+Wait 1s

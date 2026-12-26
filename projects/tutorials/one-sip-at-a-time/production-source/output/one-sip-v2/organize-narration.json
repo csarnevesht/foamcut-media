@@ -1,0 +1,10 @@
+[
+  "Fit drawing in view adjusts the view so the complete design is visible. It does not resize the foam pieces. Use this magnifier whenever you want to see the whole layout again.",
+  "Window zoom is the dashed-box zoom control. Click it, then drag a box around the cup. It brings that area closer without changing the part sizes. Click Fit again to return to the whole design.",
+  "Here is the fitted assembly. Now let us organize these actual outlines, rather than loading a ready-made cutting layout. Select moves a whole shape. We will leave a visible gap between parts and gather pieces by material.",
+  "Move the mug into the cream row. Move the fitted handle beside it with a gap, then move each steam curl. The gap keeps neighboring parts separate. Hold Shift while selecting the four pieces, then click Group selected shapes. Group keeps a selection together; it does not weld the outlines.",
+  "Move the fitted heart into the coral row, then place both cheeks beside it. Select these three shapes with Shift and group them. The cheeks can also be painted onto the mug instead of cut separately.",
+  "Box select lets you draw a selection rectangle. Drag around all three lines of text. The small heart is inside this box too, so hold Shift and click it to remove it from the selection. Group the lettering, including its inner openings, and move the words into their own area.",
+  "First move the little heart beside the coffee and face outlines. Shift-select these five surface details and group them. Move that group into a separate row. It is compact enough to cut from thin foam, or you can use the outlines as painting references. The small heart will be red.",
+  "The edited base stays separate. We now have a base, a cream group, a coral group, all the lettering, and the surface details. Fit shows the whole layout. Save this project before generating and downloading each cutting route."
+]

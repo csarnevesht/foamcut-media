@@ -1,0 +1,11 @@
+{
+  "mug": [
+    "The mug uses the same B spline technique. Click around a broad cup outline, rounding the lower corners. Close Shape finishes the solid piece. Draw the handle separately so it can sit behind the mug after cutting.",
+    "Circle starts with a center point, then a point on the rim. The pin at the top left keeps a supported command active, so you can repeat it without choosing it again. Turn the pin on for both circles, then turn it off. Make a large circle for the handle, then a smaller circle inside it for the opening. You can use ellipses for a taller handle, as in our prepared design.",
+    "For steam, draw a wide curved ribbon with B spline, then close it. A closed outline gives the foam real width. Keep the tips sturdy. Our finished design uses two separate curls."
+  ],
+  "view": [
+    "Fit adjusts the view so you can see the whole drawing. It changes how closely you are looking, not the size of your foam parts. In this toolbar, use the Fit drawing in view magnifier.",
+    "Window zoom lets you choose one region. Click its dashed-box icon, then drag around the mug's face. You are only zooming in. Click Fit again to return to the complete display."
+  ]
+}

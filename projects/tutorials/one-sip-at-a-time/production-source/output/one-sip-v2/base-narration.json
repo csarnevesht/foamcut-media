@@ -1,0 +1,8 @@
+[
+  "Start with B spline and draw a broad, rounded base. This is our real base, not a temporary sizing guide. We will refine this outline and keep it for the rest of the project.",
+  "The first curve is only the starting shape. Turn on Points and move the upper shoulders outward. Move the lower points down and apart for a wider, steadier foot. These edits change the base itself, and we will keep them.",
+  "After moving points, use Smooth point to reset their curve handles. This prevents a pinched corner. Select each shoulder and lower corner point and smooth it before straightening the long spans.",
+  "Select section edits part of an outline. Click the two upper endpoints, then Straighten. Only the span between those points becomes straight; the rounded ends stay curved.",
+  "Now select the two lower endpoints and straighten that span too. A flat bottom gives the finished display a stable standing edge, while the corners remain soft.",
+  "Use the width and height fields for the final proportions. Unlock the little padlock so you can set them independently: ten point eight inches wide and three point eight inches high. The lock normally keeps the proportions together. We keep this edited base for the whole design."
+]

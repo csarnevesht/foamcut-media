@@ -1,0 +1,5 @@
+{
+  "fit-5-final": "The ends now meet. B is the hotkey for Join segments. Choose Fix a gap, then Join nearby ends. Set Maximum gap to zero point zero zero four inches, and apply it to the one selected outline. Done welds the matching endpoints into a closed shape. The handle is one C-shaped piece; the cup will complete its opening. Leave it here while we fit the heart.",
+  "fit-8-final": "Press Shift E. At each end, pick the heart edge we are keeping and the cup guide beside it. These two joins replace the hidden overlap with the cup contour. Take your time selecting the retained sides. Next, select the fitted heart and press B. As before, choose Fix a gap, Join nearby ends, and the one selected outline. Done welds its matching endpoints. Return to Select, then move the heart back beside the original cup.",
+  "shape-actions": "The Shape Actions toggle shows or hides these extra buttons on a selected shape. Here they are switched on. The Points button reveals editable points; Select section edits only part of an outline. You can switch the extra buttons off again to clear the view. We will do that after refining the base."
+}

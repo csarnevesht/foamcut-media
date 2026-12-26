@@ -1,0 +1,98 @@
+name: proof-and-showcase-one-sip-connect-fixed-exports
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-v9/cutting.foamcut via "Load Project"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Click "Select shapes"
+Click "Fit drawing in view"
+Subtitle 100ms "1 · Base · Generate Path → Classic" spoken "First select just the base. Generate Path, then Classic, creates its cutting route. Check the red line and direction markers. This is the machine's route, so inspect it before downloading."
+Click contour id "c_1"
+Spotlight "Generate Path"
+Click "Generate Path"
+Click "Classic"
+Wait 4s
+Screenshot coffee-base-v4-route
+Subtitle 100ms "Download G-code · Save the editable route too" spoken "Download saves the current cutting program as G code for your machine. Give this job a useful name. Then choose File, Save Project to keep the full editable design and this active route. Save both before clearing the preview."
+Click "Clear selection"
+Click "Open panels"
+Fill "01-coffee-base-v4" into "File name"
+Click "Close panels"
+Spotlight "Download G-code"
+Click "Download G-code"
+Wait 1s
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "2 · Mug, handle and steam · Cream pieces" spoken "Next select the cream group: mug, handle, and both steam curls. Their grouping lets us select them together. Generate the route, download its G code, and save its FoamCut project before moving on."
+Click "Select shapes"
+Click contour id "mug"
+Click "Generate Path"
+Click "Classic"
+Wait 4s
+Screenshot coffee-cream-v4-route
+Click "Clear selection"
+Click "Open panels"
+Fill "02-coffee-cream-v4" into "File name"
+Click "Close panels"
+Click "Download G-code"
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "3 · One large red heart" spoken "Select the large heart on its own. Generate its cutting route, download the G code, and save the editable project. This is the single red heart that sits behind the mug."
+Click "Select shapes"
+Click contour id "big-heart"
+Click "Generate Path"
+Click "Classic"
+Wait 3s
+Screenshot coffee-red-heart-v4-route
+Click "Clear selection"
+Click "Open panels"
+Fill "03-coffee-red-heart-v4" into "File name"
+Click "Close panels"
+Click "Download G-code"
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "4 · All lettering · Keep the inner contours" spoken "Select the lettering group. All three lines are included: One Sip, At a Time, and Enjoy the Moment. Generate their route together, including the letter openings. Download the program and save its project."
+Click "Select shapes"
+Click contour id "text-0-0"
+Click "Generate Path"
+Click "Classic"
+Wait 5s
+Screenshot coffee-letters-route
+Click "Clear selection"
+Click "Open panels"
+Fill "04-coffee-lettering-v4" into "File name"
+Click "Close panels"
+Click "Download G-code"
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "5 · Optional surface details" spoken "The last group holds the coffee, eyes, smile, and cheeks. Cut these six surface details from thin foam and paint each color, or use their outlines as painting references. Save this route separately."
+Click "Select shapes"
+Click contour id "coffee"
+Click "Generate Path"
+Click "Classic"
+Wait 4s
+Screenshot coffee-details-v4-route
+Click "Clear selection"
+Click "Open panels"
+Fill "05-coffee-details-v4" into "File name"
+Click "Close panels"
+Click "Download G-code"
+Click "File"
+Click "Save Project"
+Wait 1s
+Click "Clear Path"
+Subtitle 100ms "Reopen a project to return to its route" spoken "The G code file is for the cutting machine. The FoamCut file is your editable project. To revisit an earlier generated route, open its saved project. Here is the base route again."
+Click "File"
+Upload demos/results/proof-and-showcase-one-sip-connect-fixed-exports-demo-chromium-connect-fixed-exports-v1/downloads/01-coffee-base-v4.foamcut via "Load Project"
+Wait 2s
+Screenshot coffee-restored-route

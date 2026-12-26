@@ -1,0 +1,129 @@
+name: proof-and-showcase-one-sip-connect-fixed-organize
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload demos/results/proof-and-showcase-one-sip-connect-fixed-fitted-demo-chromium-connect-fixed-fit-v1/downloads/one-sip-connect-assembly.foamcut via "Load Project"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Click "Disable all snapping"
+Set "Move and edit points snap to shape" to "false"
+Press Tab
+Click "Select shapes"
+Zoom to 30
+Pan to 18.2173 -8.0108
+Subtitle 100ms "Fit · See the complete design" spoken "Fit drawing in view adjusts the view so the complete design is visible. It does not resize the foam pieces. Use this magnifier whenever you want to see the whole layout again."
+Spotlight "Fit drawing in view"
+Click "Fit drawing in view"
+Wait 2s
+Subtitle 100ms "Window zoom · Inspect the fitted edges" spoken "Window zoom is the dashed-box zoom control. Click it, then drag a box around the cup. It brings that area closer without changing the part sizes. Click Fit again to return to the whole design."
+Spotlight "Zoom to a window"
+Click "Zoom to a window"
+Drag world from 5.2173 -8.8108 to 13.8173 -4.0108
+Wait 2s
+Click "Fit drawing in view"
+Zoom to 30
+Pan to 18.2173 -8.0108
+Subtitle 100ms "Organize for cutting · Move the actual pieces" spoken "Here is the fitted assembly. Now let us organize these actual outlines, rather than loading a ready-made cutting layout. Select moves a whole shape. We will leave a visible gap between parts and gather pieces by material."
+Wait 3s
+Screenshot organization-start
+Zoom to 30
+Pan to 18.2173 -8.0108
+Click contour id "c_1"
+Set "Selected shape center X" to "6.6173"
+Press Tab
+Set "Selected shape center Y" to "-3.0892"
+Press Tab
+Wait 1s
+Click "Clear selection"
+Subtitle 100ms "Cream row · Mug, fitted handle, and steam" spoken "Move the mug into the cream row. Move the fitted handle beside it with a gap, then move each steam curl. The gap keeps neighboring parts separate. Hold Shift while selecting the four pieces, then click Group selected shapes. Group keeps a selection together; it does not weld the outlines."
+Zoom to 30
+Pan to 15.650080400972 -2.511060108215
+Click contour id "mug"
+Drag world from 9.750080400972 -4.011060108215 to 21.550080400972 -1.011060108215
+Wait 1s
+Click "Clear selection"
+Zoom to 30
+Pan to 19.356710675788 -3.982863955586
+Click contour id "handle"
+Drag world from 12.657385888596 -5.632863955586 to 26.05603546298 -2.332863955586
+Wait 1s
+Click "Clear selection"
+Zoom to 30
+Pan to 19.072224604199 -6.778600897066
+Click contour id "steam-left"
+Drag world from 8.294555074535 -10.678600897066 to 29.849894133862 -2.878600897066
+Wait 1s
+Click "Clear selection"
+Zoom to 30
+Pan to 21.547750129395 -6.292972663829
+Click contour id "steam-right"
+Drag world from 9.670080599731 -10.192972663829 to 33.425419659058 -2.392972663829
+Wait 1s
+Click "Clear selection"
+Zoom to 30
+Pan to 18.2173 -8.0108
+Click contour id "mug"
+Shift click contour 2
+Shift click contour 5
+Shift click contour 6
+Click "Group selected shapes"
+Wait 2s
+Click "Clear selection"
+Screenshot organized-cream
+Subtitle 100ms "Red heart · One statement piece" spoken "Move the large fitted heart into its own area. This is our one red heart. Keep it separate from the cream pieces, lettering, and face details, so it can be cut from red foam or painted red after cutting."
+Zoom to 30
+Pan to 18.2173 -8.0108
+Click contour id "big-heart"
+Set "Selected shape center X" to "4.312598992489"
+Press Tab
+Set "Selected shape center Y" to "14.156109371586"
+Press Tab
+Wait 1s
+Click "Clear selection"
+Screenshot organized-red-heart
+Subtitle 100ms "Lettering · One Sip at a Time · Enjoy the Moment" spoken "Box select lets you draw a selection rectangle. Drag around all three lines: One Sip, At a Time, and Enjoy the Moment. Group the lettering, including its inner openings, then move all the words into their own area."
+Click "Box select"
+Drag world from 3.9173 -3.7108 to 13.0173 -0.5608
+Wait 2s
+Click "Group selected shapes"
+Wait 2s
+Click "Select shapes"
+Click contour id "text-0-0"
+Drag world from 5.729125629768 -3.5208 to 18.779125629768 -11.7908
+Wait 2s
+Click "Clear selection"
+Screenshot organized-letters
+Subtitle 100ms "Details row · Coffee, face, and cheeks" spoken "The cup is out of the way. Box select the coffee, both eyes, the smile, and both cheeks. Group these six details, then move them into a separate row. Cut them from thin foam and paint their colors, or use the outlines as painting references."
+Zoom to 60
+Pan to 9.217300000000002 -7.610799999999999
+Click "Box select"
+Drag world from 5.7173 -8.9108 to 12.8173 -6.2108
+Wait 2s
+Click "Group selected shapes"
+Wait 2s
+Click "Select shapes"
+Click "Clear selection"
+Zoom to 30
+Pan to 18.2173 -10.0108
+Click contour id "coffee"
+Drag world from 7.086890397216 -8.156356501999 to 2.486890397216 -19.716356501999
+Wait 2s
+Click "Clear selection"
+Screenshot organized-details
+Subtitle 100ms "Base and grouped parts · Save the organized project" spoken "Move the edited base back into its own separate area. We now have the base, cream pieces, one large red heart, all the lettering, and the surface details. Fit shows the whole layout. Save this project before generating and downloading each cutting route."
+Zoom to 30
+Pan to 18.2173 -8.0108
+Click contour id "c_1"
+Set "Selected shape center X" to "6.6173"
+Press Tab
+Set "Selected shape center Y" to "2.9108"
+Press Tab
+Wait 1s
+Click "Clear selection"
+Click "Fit drawing in view"
+Wait 3s
+Screenshot organized-complete
+Click "File"
+Click "Save Project"
+Wait 1s

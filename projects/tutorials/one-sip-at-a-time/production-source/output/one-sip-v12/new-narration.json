@@ -1,0 +1,8 @@
+{
+  "intro": "Let's create One Sip at a Time with FoamCut Drafting Tools. The basic workflow is simple: prepare your shapes, generate a cutting path, and download the G code for your machine. That is enough to finish in FoamCut. At the end, we will explore an optional advanced Assembled Preview.",
+  "cutting-ready": "That is the basic workflow: generate the path and download your G code. Your files are ready for the cutting machine. You can stop here.",
+  "advanced-intro": "Everything from here on is optional. In this advanced section, we will preview the finished assembly. These settings help you visualize the separate foam pieces. They are not required to generate or download your cutting code.",
+  "assembly-2": "Back in Assembled, leave the base unselected and click Make selected shapes separate pieces. The button turns green and shows a check mark. The message confirms that the selected letters are separate pieces in this preview. Their inner outlines stay openings. If you undo or reset the change, the button returns to its original state.",
+  "reel-assembly": "Your G code is ready for the machine. Optionally, use the advanced Assembled Preview to see the separate letters on the base. One Sip at a Time. Enjoy the Moment.",
+  "assembly-confirmed": "Click Make selected shapes separate pieces. The button turns green, with a check mark and a confirmation message. That means the letters are now separate parts in this preview. Their inner outlines remain openings. Next, set their thickness and position."
+}

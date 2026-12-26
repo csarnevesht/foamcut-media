@@ -1,0 +1,28 @@
+name: proof-and-showcase-one-sip-curve-base-output
+experienceMode: standard
+Navigate to /?workflow=2D_PARTS
+Wait for "Generate Path"
+Click "File"
+Upload output/one-sip-v5/cutting.foamcut via "Load Project"
+Click "Open drafting tools"
+Click "Dismiss Draft Tools notice"
+Click "Select shapes"
+Click "Fit drawing in view"
+Subtitle 100ms "1 · Base · Generate Path → Classic" spoken "First select just the base. Generate Path, then Classic, creates its cutting route. Check the red line and direction markers. This is the machine's route, so inspect it before downloading."
+Click contour id "c_1"
+Spotlight "Generate Path"
+Click "Generate Path"
+Click "Classic"
+Wait 4s
+Screenshot coffee-base-v4-route
+Subtitle 100ms "Download G-code · Save the editable route too" spoken "Download saves the current cutting program as G code for your machine. Give this job a useful name. Then choose File, Save Project to keep the full editable design and this active route. Save both before clearing the preview."
+Click "Clear selection"
+Click "Open panels"
+Fill "01-coffee-base-v4" into "File name"
+Click "Close panels"
+Spotlight "Download G-code"
+Click "Download G-code"
+Wait 1s
+Click "File"
+Click "Save Project"
+Wait 1s
