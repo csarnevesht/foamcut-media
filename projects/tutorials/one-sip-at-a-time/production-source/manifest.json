@@ -1073,5 +1073,15 @@
     "path": "output/one-sip-video/voice.mjs",
     "sha256": "7b2b6833463254f8c5e0f263f05910b2523f55831f5e94270db17a637bb8e903",
     "bytes": 1443
+  },
+  {
+    "path": "output/assembly-preview/coffee-proof.mjs",
+    "sha256": "86be6c60010a2e91a87b7659c61645473cde537c02e6554a3b10957247db6975",
+    "bytes": 4767
+  },
+  {
+    "path": "output/assembly-preview/selector-proof.mjs",
+    "sha256": "7eca59a02e7e7f6da051f9ed26665879c37782df815de46d297c758a838e7a2a",
+    "bytes": 1704
   }
 ]

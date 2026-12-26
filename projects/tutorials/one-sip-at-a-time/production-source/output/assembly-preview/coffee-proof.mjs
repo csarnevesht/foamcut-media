@@ -1,0 +1,54 @@
+import { chromium } from '@playwright/test';
+import fs from 'node:fs/promises';
+import {unzipSync,strFromU8} from 'fflate';
+const root='output/assembly-preview';
+const original=JSON.parse(strFromU8(unzipSync(await fs.readFile('output/one-sip-v10/assembly.foamcut'))['project.json']));
+const browser=await chromium.launch({args:["--enable-webgl","--ignore-gpu-blocklist","--use-angle=swiftshader","--enable-unsafe-swiftshader"]});
+try {
+ const context=await browser.newContext({viewport:{width:1440,height:1000}});
+ const page=await context.newPage(); page.on('pageerror',error=>console.log('PAGE ERROR',error.message));
+ await page.addInitScript(()=>{Object.defineProperty(window,'showSaveFilePicker',{value:undefined,configurable:true});localStorage.setItem('foamcut-experience-mode','standard');localStorage.setItem('foamcut-experience-user-chosen','1');});
+ await page.goto('http://127.0.0.1:5178/?workflow=2D_PARTS');
+ await page.waitForFunction(()=>!!window.foamCutStore&&!!window.paper?.project);
+ await page.evaluate(async data=>{const{applyProjectFromJson}=await import('/src/utils/projectFile.ts');const{useExperienceStore}=await import('/src/state/experienceStore.ts');useExperienceStore.getState().setGuideCardsMode('off');applyProjectFromJson(JSON.stringify(data),window.foamCutStore);},original);
+ await page.getByRole('button',{name:'Open panels',exact:true}).click();
+ const expand=page.getByRole('button',{name:'Expand 3D preview',exact:true});if(await expand.isVisible())await expand.click();
+ await page.getByRole('button',{name:'Assembled',exact:true}).click();
+ const select=async ids=>page.evaluate(ids=>window.foamCutStore.getState().setSelectedContourIds(ids),ids);
+ const apply=async(ids,thickness,elevation,color)=>{
+  await select(ids);
+  await page.getByLabel('Assembly thickness',{exact:true}).fill(String(thickness));
+  await page.getByLabel('Assembly elevation',{exact:true}).fill(String(elevation));
+  await page.getByLabel('Assembly color',{exact:true}).fill(color);
+  await page.getByRole('button',{name:'Apply to selected pieces',exact:true}).click();
+ };
+ const letters=original.contours.filter(c=>c.id.startsWith('text-')).map(c=>c.id);
+ await select(letters);
+ await page.getByRole('button',{name:'Make selected shapes separate pieces',exact:true}).click();
+ await apply(letters,.2,.75,'#fff1d4');
+ await apply(['c_1'],.75,0,'#9b552b');
+ await apply(['big-heart'],.6,0,'#d9242c');
+ await apply(['mug','handle','steam-left','steam-right'],.75,0,'#fff1d4');
+ await apply(['coffee','eye-left','eye-right','smile','cheek-left','cheek-right'],.05,.75,'#663613');
+ await apply(['cheek-left','cheek-right'],.05,.75,'#ff9977');
+ await select([]);
+ await page.getByTestId('assembly-preview').scrollIntoViewIfNeeded();
+ await page.waitForTimeout(700);
+ await page.screenshot({path:`${root}/coffee-panel.png`});
+ await page.getByRole('button',{name:'Open 3D preview fullscreen',exact:true}).click();
+ await page.waitForTimeout(1000);
+ await page.screenshot({path:`${root}/coffee-assembled.png`});
+ if(await page.getByRole('alert').count())throw Error(await page.getByRole('alert').allTextContents());
+ const count=await page.getByTestId('assembly-preview').getAttribute('data-part-count');
+ if(count!=='40')throw Error(`Expected 40 physical pieces / 8 counters, got ${count}`);
+ const verification=await page.evaluate(()=>window.foamCutStore.getState().contours.map(c=>({id:c.id,closed:c.path.closed,segments:c.path.segments.map(s=>({point:{x:s.point.x,y:s.point.y},handleIn:{x:s.handleIn.x,y:s.handleIn.y},handleOut:{x:s.handleOut.x,y:s.handleOut.y}})),assembly:c.assembly})));
+ let difference=0;
+ for(const c of verification){const before=original.contours.find(x=>x.id===c.id);if(before.segments.length!==c.segments.length||!c.closed)throw Error('Geometry changed '+c.id);for(let i=0;i<c.segments.length;i++)for(const field of ['point','handleIn','handleOut'])for(const axis of ['x','y'])difference=Math.max(difference,Math.abs(c.segments[i][field][axis]-(before.segments[i][field]?.[axis]||0)));}
+ if(difference>1e-8)throw Error('Preview changed cutting geometry');
+ await page.getByRole('button',{name:'Close fullscreen preview',exact:true}).click();
+ await page.getByRole('button',{name:/^File\b/}).click();
+ const download=page.waitForEvent('download');await page.getByText('Save Project',{exact:true}).click();await(await download).saveAs(`${root}/coffee-display-assembled.foamcut`);
+ await fs.writeFile(`${root}/verification.json`,JSON.stringify({physicalPieces:40,letterOpenings:8,cuttingContours:48,maximumGeometryDifference:difference,usesNativeAssemblyPreview:true},null,2));
+ console.log('Verified native assembly:',count,'pieces; cut geometry difference',difference);
+ await context.close();
+} finally {await browser.close()}

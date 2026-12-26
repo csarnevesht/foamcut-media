@@ -1,0 +1,22 @@
+{
+  "sourceVideo": "output/surf-reel-gcode/foamcut-surf-reel-gcode-preview.mp4",
+  "title": "Make Foam Letters Fit a Wave 🌊",
+  "youtube": {
+    "url": "https://www.youtube.com/shorts/kG7SEEFeyfI",
+    "title": "Make Foam Letters Fit a Wave 🌊 | FoamCut Drafting Tools #Shorts",
+    "channel": "@FoamCut-io",
+    "status": "Published; publication confirmation and live Shorts page verified",
+    "checks": "Complete; no issues found",
+    "relatedVideo": "https://youtu.be/HW82Xy3aPF0",
+    "cover": "output/surf-photo/cover.jpg"
+  },
+  "instagram": {
+    "account": "@foamcut.io",
+    "status": "Published; shared-reel confirmation and live reel page verified",
+    "aspectRatio": "9:16",
+    "soundOn": true,
+    "aiLabel": true,
+    "cover": "output/surf-reel-gcode/instagram-cover.jpg",
+    "url": "https://www.instagram.com/foamcut.io/reel/DhZA9kmRaZm/"
+  }
+}
