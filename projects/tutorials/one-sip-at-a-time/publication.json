@@ -1,0 +1,89 @@
+{
+  "tutorial": "https://foamcut.io/tutorials/one-sip-at-a-time",
+  "canonicalPublicObjects": [
+    "videos/demos/proof-and-showcase-one-sip-at-a-time--voice-talia.mp4",
+    "videos/demos/advanced-workflows-one-sip-assembled-preview--voice-talia.mp4",
+    "videos/promos/one-sip-at-a-time-reel.mp4",
+    "images/tutorials/one-sip-at-a-time.png",
+    "videos/demos/proof-and-showcase-one-sip-at-a-time--voice-talia.vtt",
+    "projects/tutorials/one-sip-at-a-time/project-files.zip",
+    "projects/tutorials/one-sip-at-a-time/sample-gcode.zip"
+  ],
+  "archiveFiles": [
+    {
+      "path": "videos/demos/proof-and-showcase-one-sip-at-a-time--voice-talia.mp4",
+      "bytes": 50629497,
+      "sha256": "062356f9ea64195881b889d9061fb38b7f8c25b479effefc791a398808629508"
+    },
+    {
+      "path": "videos/demos/advanced-workflows-one-sip-assembled-preview--voice-talia.mp4",
+      "bytes": 8955227,
+      "sha256": "6c4f7f8d0e0c40ff0db13cb6d5aa907f7ec3f81f4ab21b6d61ec9af7585f29a4"
+    },
+    {
+      "path": "videos/promos/one-sip-at-a-time-reel.mp4",
+      "bytes": 2248558,
+      "sha256": "1f947724759fdbe5cce46cbb4fbf317eb2c1e9defed8f74946398159eca95e84"
+    },
+    {
+      "path": "images/tutorials/one-sip-at-a-time.png",
+      "bytes": 2173472,
+      "sha256": "067f3c32f519d418646c0e2609cff958c806e9fab2adb6a9d031b5e7d098f6ec"
+    },
+    {
+      "path": "projects/tutorials/one-sip-at-a-time/fitted-design.foamcut",
+      "bytes": 34051,
+      "sha256": "7c690c276cfc9d608ac74d3dcc6275a9e8f9321f52d5bf720b743761df74d1a3"
+    },
+    {
+      "path": "projects/tutorials/one-sip-at-a-time/cutting-layout.foamcut",
+      "bytes": 34023,
+      "sha256": "ca179f7c11867de06eec48ed93680df3954ea0e87654da344bdf4e11518bbe52"
+    },
+    {
+      "path": "projects/tutorials/one-sip-at-a-time/assembly-lesson-start.foamcut",
+      "bytes": 34088,
+      "sha256": "b3bfe552f3bee1a1eb5f3f2e341ca54f7ada0b502f242f9d3ebe3ca7fc6de2d6"
+    },
+    {
+      "path": "projects/tutorials/one-sip-at-a-time/assembled-display.foamcut",
+      "bytes": 63635,
+      "sha256": "c5bd461e4dd94246943b9928ede0b99e6b5cd0e880bcad0da877053169bb0bfe"
+    },
+    {
+      "path": "projects/tutorials/one-sip-at-a-time/full-script.md",
+      "bytes": 16952,
+      "sha256": "0f0edf87c4ad386175a7786ffbc46f9a5e1a6fa527a7ff59f9d6cf9a9c1c8ee6"
+    },
+    {
+      "path": "projects/tutorials/one-sip-at-a-time/reel-script.md",
+      "bytes": 747,
+      "sha256": "ab81e5b24f3106dcec4769b407fe499fc65b1d26c0e22a29dcae66c94136da6e"
+    },
+    {
+      "path": "videos/demos/proof-and-showcase-one-sip-at-a-time--voice-talia.vtt",
+      "bytes": 20918,
+      "sha256": "12ecbe4a71aa121c7dede46264edc8e2d0c6df9cd0fbff5b5842dada233ebdf0"
+    },
+    {
+      "path": "projects/tutorials/one-sip-at-a-time/README.md",
+      "bytes": 1415,
+      "sha256": "6b82e896f20df64e656871b29b06e5ea125cdfdae896276a688201ca20b0a4d3"
+    },
+    {
+      "path": "projects/tutorials/one-sip-at-a-time/project-files.zip",
+      "bytes": 434153,
+      "sha256": "fb4f63d3572ebfe634d9cd754bb27f1f979dcd06ba70c0372de95c6fefe778ca"
+    },
+    {
+      "path": "projects/tutorials/one-sip-at-a-time/sample-gcode.zip",
+      "bytes": 24692,
+      "sha256": "93a8f4d1d746b2d09947524ee3bb7c99a7544436c3b6fdda5227c025274b6797"
+    }
+  ],
+  "unlinkedUploadAliases": [
+    "proof-and-showcase-one-sip-at-a-time--voice-talia.mp4",
+    "advanced-workflows-one-sip-assembled-preview--voice-talia.mp4",
+    "proof-and-showcase-one-sip-at-a-time--voice-talia.vtt"
+  ]
+}

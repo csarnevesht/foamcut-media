@@ -1,0 +1,877 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.447
+Let's create One Sip at a Time with FoamCut Drafting Tools. The
+
+2
+00:00:04.447 --> 00:00:08.895
+basic workflow is simple: prepare your shapes, generate a cutting path, and
+
+3
+00:00:08.895 --> 00:00:13.342
+download the G code for your machine. That is enough to finish
+
+4
+00:00:13.342 --> 00:00:17.789
+in FoamCut. At the end, we will explore an optional advanced Assembled
+
+5
+00:00:17.789 --> 00:00:18.160
+Preview.
+
+6
+00:00:19.680 --> 00:00:24.449
+New to the toolbar? Rest your pointer over a tool. FoamCut shows
+
+7
+00:00:24.449 --> 00:00:29.218
+its explanation. Here is B spline, a tool for smooth curves. Pause
+
+8
+00:00:29.218 --> 00:00:32.000
+and read the help before choosing it.
+
+9
+00:00:33.000 --> 00:00:38.669
+You can also search instead of recognizing every icon. Click Search, type
+
+10
+00:00:38.669 --> 00:00:42.920
+spline, choose the result, and select Draw B spline.
+
+11
+00:00:43.920 --> 00:00:47.920
+Start with B spline and draw a broad, rounded base. We will
+
+12
+00:00:47.920 --> 00:00:51.920
+refine this outline and keep it for the rest of the project.
+
+13
+00:00:55.360 --> 00:00:59.762
+The Shape Actions toggle shows or hides these extra buttons on a
+
+14
+00:00:59.762 --> 00:01:04.163
+selected shape. Here they are switched on. The Points button reveals editable
+
+15
+00:01:04.163 --> 00:01:08.565
+points; Select section edits only part of an outline. You can switch
+
+16
+00:01:08.565 --> 00:01:12.966
+the extra buttons off again to clear the view. We will do
+
+17
+00:01:12.966 --> 00:01:14.800
+that after refining the base.
+
+18
+00:01:16.080 --> 00:01:20.400
+The first curve is only the starting shape. Turn on Points and
+
+19
+00:01:20.400 --> 00:01:24.720
+move the upper shoulders outward. Move the lower points down and apart
+
+20
+00:01:24.720 --> 00:01:29.040
+for a wider, steadier foot. These edits change the base itself, and
+
+21
+00:01:29.040 --> 00:01:30.480
+we will keep them
+
+22
+00:01:31.480 --> 00:01:36.311
+After moving points, use Smooth point to reset their curve handles. This
+
+23
+00:01:36.311 --> 00:01:41.142
+prevents a pinched corner. Select each shoulder and lower corner point and
+
+24
+00:01:41.142 --> 00:01:43.960
+smooth it before straightening the long spans
+
+25
+00:01:44.960 --> 00:01:50.116
+Select section edits part of an outline. Click the two upper endpoints,
+
+26
+00:01:50.116 --> 00:01:55.271
+then Straighten. Only the span between those points becomes straight; the rounded
+
+27
+00:01:55.271 --> 00:01:56.560
+ends stay curved
+
+28
+00:01:57.560 --> 00:02:02.147
+Now select the two lower endpoints and straighten that span too. A
+
+29
+00:02:02.147 --> 00:02:06.733
+flat bottom gives the finished display a stable standing edge, while the
+
+30
+00:02:06.733 --> 00:02:07.880
+corners remain soft
+
+31
+00:02:08.880 --> 00:02:13.271
+Use the width and height fields for the final proportions. Unlock the
+
+32
+00:02:13.271 --> 00:02:17.663
+little padlock so you can set them independently: ten point eight inches
+
+33
+00:02:17.663 --> 00:02:22.054
+wide and three point eight inches high. The lock normally keeps the
+
+34
+00:02:22.054 --> 00:02:26.080
+proportions together. We keep this edited base for the whole design
+
+35
+00:02:27.080 --> 00:02:31.650
+There are two extra points in these shoulders. They create a second
+
+36
+00:02:31.650 --> 00:02:36.221
+change of direction before the flat top. Click each extra point and
+
+37
+00:02:36.221 --> 00:02:40.791
+choose Delete point. This removes only that anchor, keeping the outline closed.
+
+38
+00:02:40.791 --> 00:02:44.600
+Fewer points give us one clean curve on each side.
+
+39
+00:02:45.600 --> 00:02:50.238
+First choose Horizontal in Direction to keep handle movements level. Then click
+
+40
+00:02:50.238 --> 00:02:54.876
+Edit shape in the floating shape controls. In Points, click the blue
+
+41
+00:02:54.876 --> 00:02:59.514
+point where the left shoulder meets the flat top, then choose Curve
+
+42
+00:02:59.514 --> 00:03:04.152
+point. This gives the point two independent curve handles. Dragging a handle
+
+43
+00:03:04.152 --> 00:03:08.790
+changes the bend without moving the point. Drag the shoulder handle left.
+
+44
+00:03:08.790 --> 00:03:13.428
+Horizontal keeps it level with the point, so the curve flows into
+
+45
+00:03:13.428 --> 00:03:17.680
+the flat edge without a kink. The top itself stays straight.
+
+46
+00:03:18.680 --> 00:03:23.086
+Click Done to keep the left adjustment. Clear the selection, select the
+
+47
+00:03:23.086 --> 00:03:27.492
+base again, and click Edit shape for the right shoulder. Click the
+
+48
+00:03:27.492 --> 00:03:31.898
+point at the end of the flat top. Curve point gives it
+
+49
+00:03:31.898 --> 00:03:36.304
+independent handles. Keep the handle along the top flat, and drag the
+
+50
+00:03:36.304 --> 00:03:40.709
+shoulder handle right. Both handles now meet the straight edge horizontally. Click
+
+51
+00:03:40.709 --> 00:03:45.115
+Done to close Edit shape, then return Direction to Free. Escape clears
+
+52
+00:03:45.115 --> 00:03:49.521
+the selection so we can inspect the outline. The shoulders are smoother,
+
+53
+00:03:49.521 --> 00:03:53.560
+and the flat top, standing edge, and overall dimensions are preserved.
+
+54
+00:03:54.600 --> 00:03:59.695
+Click Points to reveal editable points. Drag this point and watch the
+
+55
+00:03:59.695 --> 00:04:04.791
+outline change. Let's undo our experiment: open Edit, then Undo. Undo restores
+
+56
+00:04:04.791 --> 00:04:09.886
+the previous shape. Hide Points and turn off the extra shape buttons
+
+57
+00:04:09.886 --> 00:04:11.160
+while we continue
+
+58
+00:04:12.160 --> 00:04:16.752
+The mug uses the same B spline technique. Click around a broad
+
+59
+00:04:16.752 --> 00:04:21.345
+cup outline, rounding the lower corners. Close Shape finishes the solid piece.
+
+60
+00:04:21.345 --> 00:04:25.937
+Draw the handle separately so it can sit behind the mug after
+
+61
+00:04:25.937 --> 00:04:26.320
+cutting.
+
+62
+00:04:27.320 --> 00:04:31.227
+Circle starts with a center point, then a point on the rim.
+
+63
+00:04:31.227 --> 00:04:35.133
+The pin at the top left keeps a supported command active, so
+
+64
+00:04:35.133 --> 00:04:39.040
+you can repeat it without choosing it again. Turn the pin on
+
+65
+00:04:39.040 --> 00:04:42.947
+for both circles, then turn it off. Make a large circle for
+
+66
+00:04:42.947 --> 00:04:46.853
+the handle, then a smaller circle inside it for the opening. You
+
+67
+00:04:46.853 --> 00:04:50.760
+can use ellipses for a taller handle, as in our prepared design.
+
+68
+00:04:51.760 --> 00:04:56.740
+For steam, draw a wide curved ribbon with B spline, then close
+
+69
+00:04:56.740 --> 00:05:01.720
+it. A closed outline gives the foam real width. Keep the tips
+
+70
+00:05:01.720 --> 00:05:05.040
+sturdy. Our finished design uses two separate curls.
+
+71
+00:05:06.040 --> 00:05:10.868
+For the heart, start with a clear black silhouette. File, Import brings
+
+72
+00:05:10.868 --> 00:05:15.696
+in the image. Set its width, then place it. The image is
+
+73
+00:05:15.696 --> 00:05:19.720
+a reference; Quick Trace will create the editable cutting outline
+
+74
+00:05:22.960 --> 00:05:27.925
+Place Text turns words into outlines. Type One Sip, choose a bold
+
+75
+00:05:27.925 --> 00:05:32.889
+font, and set the letter size. Click Place On Canvas, then click
+
+76
+00:05:32.889 --> 00:05:37.440
+where the words belong. Use generous strokes for small foam letters
+
+77
+00:05:38.440 --> 00:05:44.102
+Here are the cup, heart, steam, face, and lettering outlines with the
+
+78
+00:05:44.102 --> 00:05:49.763
+base we just drew and refined. We are keeping that same base.
+
+79
+00:05:49.763 --> 00:05:55.425
+Before organizing the cutting layout, let us fit the handle and heart
+
+80
+00:05:55.425 --> 00:05:56.840
+to the cup.
+
+81
+00:05:57.840 --> 00:06:02.288
+The two handle outlines belong together. Select the pair and move it
+
+82
+00:06:02.288 --> 00:06:06.736
+into clear space. Working beside the assembled design makes it easier to
+
+83
+00:06:06.736 --> 00:06:08.960
+see which edges we are keeping.
+
+84
+00:06:09.960 --> 00:06:14.263
+Select the cup and duplicate it with Command D on Mac, or
+
+85
+00:06:14.263 --> 00:06:18.566
+Control D on Windows. The Center X and Y fields at the
+
+86
+00:06:18.566 --> 00:06:22.869
+bottom move the selected shape by its center. Use them to position
+
+87
+00:06:22.869 --> 00:06:27.171
+this copy precisely over the handle. The original cup stays in place.
+
+88
+00:06:27.171 --> 00:06:30.040
+This copy gives us the exact fitting edge.
+
+89
+00:06:31.040 --> 00:06:35.350
+The pin is at the top left. Turn it on to keep
+
+90
+00:06:35.350 --> 00:06:39.660
+a supported command active for repeated edits. D is the hotkey for
+
+91
+00:06:39.660 --> 00:06:43.969
+Section Delete. A hotkey is a keyboard shortcut. Draw a box around
+
+92
+00:06:43.969 --> 00:06:47.920
+the unwanted parts of the copy and the hidden handle edges.
+
+93
+00:06:48.920 --> 00:06:53.147
+Shift E is the shortcut for Trim Two Lines. Despite its name,
+
+94
+00:06:53.147 --> 00:06:57.374
+it can join these curved edges too. Turn off Trim shorter end
+
+95
+00:06:57.374 --> 00:07:01.601
+and Picked segments only, so our clicks choose the sides to keep
+
+96
+00:07:01.601 --> 00:07:05.827
+across the whole paths. Click the retained handle edge, then the matching
+
+97
+00:07:05.827 --> 00:07:10.054
+cup guide. Work around both ends of the handle. The pin keeps
+
+98
+00:07:10.054 --> 00:07:12.520
+the tool ready for each next pair.
+
+99
+00:07:13.520 --> 00:07:18.068
+The ends now meet. Keep only the handle selected. Use Search in
+
+100
+00:07:18.068 --> 00:07:22.616
+the drafting toolbar, type connect, choose Connect and Join, then Connect Pieces.
+
+101
+00:07:22.616 --> 00:07:27.164
+For one open outline, the dashed preview shows how its two ends
+
+102
+00:07:27.164 --> 00:07:31.712
+will connect. Auto is on by default. It measures the gap for
+
+103
+00:07:31.712 --> 00:07:36.259
+this outline, so there is no gap value to enter. Check the
+
+104
+00:07:36.259 --> 00:07:40.807
+preview and click Done to close the outline. Touching ends become one
+
+105
+00:07:40.807 --> 00:07:45.355
+point, keeping the surrounding curves. The handle is one C-shaped piece; its
+
+106
+00:07:45.355 --> 00:07:49.903
+opening will be completed by the cup. Leave it here while we
+
+107
+00:07:49.903 --> 00:07:51.040
+fit the heart.
+
+108
+00:07:52.080 --> 00:07:55.803
+Now move the heart below the design, and bring down a fresh
+
+109
+00:07:55.803 --> 00:07:59.526
+copy of the cup. We will remove the heart edge that would
+
+110
+00:07:59.526 --> 00:08:03.249
+otherwise overlap the cup. Its visible shape stays the same when the
+
+111
+00:08:03.249 --> 00:08:04.800
+two pieces are brought together.
+
+112
+00:08:05.800 --> 00:08:10.360
+Pin Section Delete again. First remove the unused side of the cup
+
+113
+00:08:10.360 --> 00:08:14.920
+copy. Then open the heart along the hidden edge. Keep the cup
+
+114
+00:08:14.920 --> 00:08:17.960
+edge that will form the new fitted boundary.
+
+115
+00:08:18.960 --> 00:08:23.591
+Press Shift E. At each end, pick the heart edge we are
+
+116
+00:08:23.591 --> 00:08:28.223
+keeping and the cup guide beside it. These two joins replace the
+
+117
+00:08:28.223 --> 00:08:32.854
+hidden overlap with the cup contour. Take your time selecting the retained
+
+118
+00:08:32.854 --> 00:08:37.485
+sides. Then turn off the pin and select only the fitted heart.
+
+119
+00:08:37.485 --> 00:08:42.117
+Search for connect again, choose Connect and Join, then Connect Pieces, keep
+
+120
+00:08:42.117 --> 00:08:46.748
+Auto on, check the endpoint preview, and click Done to close this
+
+121
+00:08:46.748 --> 00:08:47.520
+outline too.
+
+122
+00:08:48.520 --> 00:08:52.557
+Bring the fitted heart and handle back to the cup. Their new
+
+123
+00:08:52.557 --> 00:08:56.594
+edges follow the cup exactly. The base is still the edited shape
+
+124
+00:08:56.594 --> 00:09:00.631
+we created at the start. Now we can organize the separate foam
+
+125
+00:09:00.631 --> 00:09:01.640
+pieces for cutting.
+
+126
+00:09:02.640 --> 00:09:06.900
+Fit drawing in view adjusts the view so the complete design is
+
+127
+00:09:06.900 --> 00:09:11.160
+visible. It does not resize the foam pieces. Use this magnifier whenever
+
+128
+00:09:11.160 --> 00:09:14.000
+you want to see the whole layout again
+
+129
+00:09:15.000 --> 00:09:19.498
+Window zoom is the dashed-box zoom control. Click it, then drag a
+
+130
+00:09:19.498 --> 00:09:23.997
+box around the cup. It brings that area closer without changing the
+
+131
+00:09:23.997 --> 00:09:28.120
+part sizes. Click Fit again to return to the whole design
+
+132
+00:09:29.120 --> 00:09:33.788
+Here is the fitted assembly. First move the base into free space
+
+133
+00:09:33.788 --> 00:09:38.456
+below the design. That lets us box-select the lettering later without also
+
+134
+00:09:38.456 --> 00:09:43.125
+selecting the base. The Center X and Y fields position one selected
+
+135
+00:09:43.125 --> 00:09:47.793
+shape precisely, without changing its size. We will use them to arrange
+
+136
+00:09:47.793 --> 00:09:48.960
+the separate parts.
+
+137
+00:09:49.960 --> 00:09:54.606
+Move the mug into the cream row. Move the fitted handle beside
+
+138
+00:09:54.606 --> 00:09:59.253
+it with a gap, then move each steam curl. The gap keeps
+
+139
+00:09:59.253 --> 00:10:03.899
+neighboring parts separate. Hold Shift while selecting the four pieces, then click
+
+140
+00:10:03.899 --> 00:10:08.546
+Group selected shapes. Group keeps a selection together; it does not weld
+
+141
+00:10:08.546 --> 00:10:09.320
+the outlines
+
+142
+00:10:10.320 --> 00:10:14.357
+Move the large fitted heart into its own area. This is our
+
+143
+00:10:14.357 --> 00:10:18.394
+one red heart. Keep it separate from the cream pieces, lettering, and
+
+144
+00:10:18.394 --> 00:10:22.431
+face details, so it can be cut from red foam or painted
+
+145
+00:10:22.431 --> 00:10:23.440
+red after cutting.
+
+146
+00:10:24.440 --> 00:10:29.189
+Box select lets you draw a selection rectangle. Drag around all three
+
+147
+00:10:29.189 --> 00:10:33.939
+lines: One Sip, At a Time, and Enjoy the Moment. Group the
+
+148
+00:10:33.939 --> 00:10:38.688
+lettering, including its inner openings, then move all the words into their
+
+149
+00:10:38.688 --> 00:10:39.480
+own area.
+
+150
+00:10:40.480 --> 00:10:45.024
+The cup is out of the way. Box select the coffee, both
+
+151
+00:10:45.024 --> 00:10:49.568
+eyes, the smile, and both cheeks. Group these six details, then move
+
+152
+00:10:49.568 --> 00:10:54.112
+them into a separate row. Cut them from thin foam and paint
+
+153
+00:10:54.112 --> 00:10:57.520
+their colors, or use the outlines as painting references.
+
+154
+00:10:58.520 --> 00:11:03.231
+Move the edited base back into its own separate area. We now
+
+155
+00:11:03.231 --> 00:11:07.941
+have the base, cream pieces, one large red heart, all the lettering,
+
+156
+00:11:07.941 --> 00:11:12.652
+and the surface details. Fit shows the whole layout. Save this project
+
+157
+00:11:12.652 --> 00:11:15.400
+before generating and downloading each cutting route.
+
+158
+00:11:16.400 --> 00:11:21.665
+First select just the base. Generate Path, then Classic, creates its cutting
+
+159
+00:11:21.665 --> 00:11:26.929
+route. Check the cutting line and green direction markers. This is the
+
+160
+00:11:26.929 --> 00:11:30.000
+machine's route, so inspect it before downloading.
+
+161
+00:11:31.000 --> 00:11:35.628
+Download saves the current cutting program as G code for your machine.
+
+162
+00:11:35.628 --> 00:11:40.255
+Give this job a useful name. Then choose File, Save Project to
+
+163
+00:11:40.255 --> 00:11:44.883
+keep the full editable design and this active route. Save both before
+
+164
+00:11:44.883 --> 00:11:46.040
+clearing the preview
+
+165
+00:11:47.040 --> 00:11:52.102
+Next select the cream group: mug, handle, and both steam curls. Their
+
+166
+00:11:52.102 --> 00:11:57.164
+grouping lets us select them together. Generate the route, download its G
+
+167
+00:11:57.164 --> 00:12:00.960
+code, and save its FoamCut project before moving on
+
+168
+00:12:04.320 --> 00:12:08.501
+Select the large heart on its own. Generate its cutting route, download
+
+169
+00:12:08.501 --> 00:12:12.681
+the G code, and save the editable project. This is the single
+
+170
+00:12:12.681 --> 00:12:15.120
+red heart that sits behind the mug.
+
+171
+00:12:17.000 --> 00:12:22.091
+Select the lettering group. All three lines are included: One Sip, At
+
+172
+00:12:22.091 --> 00:12:27.182
+a Time, and Enjoy the Moment. Generate their route together, including the
+
+173
+00:12:27.182 --> 00:12:31.000
+letter openings. Download the program and save its project.
+
+174
+00:12:36.000 --> 00:12:41.120
+The last group holds the coffee, eyes, smile, and cheeks. Cut these
+
+175
+00:12:41.120 --> 00:12:46.240
+six surface details from thin foam and paint each color, or use
+
+176
+00:12:46.240 --> 00:12:50.080
+their outlines as painting references. Save this route separately.
+
+177
+00:12:51.400 --> 00:12:55.990
+The G code file is for the cutting machine. The FoamCut file
+
+178
+00:12:55.990 --> 00:13:00.580
+is your editable project. To revisit an earlier generated route, open its
+
+179
+00:13:00.580 --> 00:13:03.640
+saved project. Here is the base route again
+
+180
+00:13:04.640 --> 00:13:09.510
+After cutting, paint the pieces and assemble them in layers: one large
+
+181
+00:13:09.510 --> 00:13:14.380
+red heart behind the smiling cream mug, steam above, and cream words
+
+182
+00:13:14.380 --> 00:13:19.251
+on the caramel base. One Sip at a Time. Enjoy the Moment.
+
+183
+00:13:19.251 --> 00:13:21.280
+Made with FoamCut Drafting Tools.
+
+184
+00:13:22.560 --> 00:13:26.669
+That is the basic workflow: generate the path and download your G
+
+185
+00:13:26.669 --> 00:13:30.778
+code. Your files are ready for the cutting machine. You can stop
+
+186
+00:13:30.778 --> 00:13:31.120
+here.
+
+187
+00:13:32.640 --> 00:13:37.173
+Everything from here on is optional. In this advanced section, we will
+
+188
+00:13:37.173 --> 00:13:41.707
+preview the finished assembly. These settings help you visualize the separate foam
+
+189
+00:13:41.707 --> 00:13:46.240
+pieces. They are not required to generate or download your cutting code.
+
+190
+00:13:47.760 --> 00:13:52.385
+Let's make the words sit on the base as separate foam pieces.
+
+191
+00:13:52.385 --> 00:13:57.011
+Open the right side panels, find Three D Preview, and choose Assembled.
+
+192
+00:13:57.011 --> 00:14:01.636
+The base and other parts are already set up here. In Choose
+
+193
+00:14:01.636 --> 00:14:06.262
+shapes, click Select area. Place points around all three lines of lettering,
+
+194
+00:14:06.262 --> 00:14:10.887
+then double click to finish. Uncheck Shape one, the base. Keep the
+
+195
+00:14:10.887 --> 00:14:13.200
+letters and their inner openings selected.
+
+196
+00:14:14.720 --> 00:14:18.743
+Generate Path creates the cutting route. It does not tell the preview
+
+197
+00:14:18.743 --> 00:14:22.766
+that these letters are separate parts. Here we generate the selected letters
+
+198
+00:14:22.766 --> 00:14:26.789
+using Classic. Even with the letters still selected and a path generated,
+
+199
+00:14:26.789 --> 00:14:30.811
+you can close the right panel and click its tab to open
+
+200
+00:14:30.811 --> 00:14:34.834
+it again. You do not need to generate a path just to
+
+201
+00:14:34.834 --> 00:14:35.840
+use Assembled Preview.
+
+202
+00:14:37.360 --> 00:14:42.280
+Click Make selected shapes separate pieces. The button turns green, with a
+
+203
+00:14:42.280 --> 00:14:47.200
+check mark and a confirmation message. That means the letters are now
+
+204
+00:14:47.200 --> 00:14:52.120
+separate parts in this preview. Their inner outlines remain openings. Next, set
+
+205
+00:14:52.120 --> 00:14:53.760
+their thickness and position.
+
+206
+00:14:55.280 --> 00:14:59.490
+Thickness is how thick the letters will look. Enter zero point two
+
+207
+00:14:59.490 --> 00:15:03.701
+five inches for quarter inch letters. Front position places the back of
+
+208
+00:15:03.701 --> 00:15:07.911
+the letters above the back of the base. Our base is zero
+
+209
+00:15:07.911 --> 00:15:12.121
+point seven five inches thick, so enter zero point seven five here.
+
+210
+00:15:12.121 --> 00:15:16.331
+Choose a cream color, then click Apply to selected pieces. Now the
+
+211
+00:15:16.331 --> 00:15:19.840
+letters sit on the front of the solid brown base.
+
+212
+00:15:21.360 --> 00:15:25.880
+Click Full Screen for a closer look. Drag inside the preview to
+
+213
+00:15:25.880 --> 00:15:30.400
+rotate the finished display. Notice the solid base behind the raised words,
+
+214
+00:15:30.400 --> 00:15:34.920
+including through the letter openings. This is FoamCut's native Assembled Preview. Use
+
+215
+00:15:34.920 --> 00:15:39.440
+Cut shapes when you want to return to reviewing the cutting geometry.
+
+216
+00:15:40.960 --> 00:15:45.544
+These are preview settings. They do not move the cutting outlines or
+
+217
+00:15:45.544 --> 00:15:50.128
+change the generated G code. Save the FoamCut project to keep the
+
+218
+00:15:50.128 --> 00:15:54.712
+colors, thicknesses, and assembly positions. Your downloaded cutting program remains a separate
+
+219
+00:15:54.712 --> 00:15:56.240
+file for the machine.

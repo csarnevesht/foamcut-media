@@ -31,3 +31,9 @@ Do not put these binaries back in the main `foamCut` repo.
 4. Confirm `https://media.foamcut.io/videos/demos/your-video.mp4` responds before adding an app link.
 
 See `docs/deployment/media-r2.md` in `foamCut` for the complete delivery, cache, and offline-installer process.
+
+## One Sip at a Time project tutorial
+
+Tutorial: https://foamcut.io/tutorials/one-sip-at-a-time
+
+The full tutorial, standalone advanced lesson and reel are under videos/demos and videos/promos. The approved cover is images/tutorials/one-sip-at-a-time.png. Editable source projects, scripts, the public project pack and a separate sample-G-code pack are under projects/tutorials/one-sip-at-a-time. Root-level copies of the three narrated-demo assets are unlinked upload aliases; the canonical playback paths are under videos/demos.
