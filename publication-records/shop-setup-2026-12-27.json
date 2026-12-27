@@ -1,0 +1,28 @@
+{
+  "page": "https://foamcut.io/connect-cutter",
+  "voice": "Talia - Warm Confident Narrator",
+  "music": false,
+  "hardwareFootage": "Simulated Mach3, Windows launch, and network; Windows network list is illustrated. Actual FoamCut UI.",
+  "assets": [
+    {
+      "path": "videos/tutorials/shop-setup/send-to-shop-simple-v1.mp4",
+      "bytes": 9217830,
+      "sha256": "9eb92e2e76981d14226eacf3c3aa7cc5607588ab632647ed11ad44d9ed7b5eda"
+    },
+    {
+      "path": "videos/tutorials/shop-setup/connect-phone-hotspot-v1.mp4",
+      "bytes": 6684749,
+      "sha256": "3e7b0a57c3f5ad3ee4b42a4fd8002e435b601e76137c78def9d74c6b8767b866"
+    },
+    {
+      "path": "videos/tutorials/shop-setup/send-to-shop-simple-v1.srt",
+      "bytes": 2486,
+      "sha256": "2eae10f53e5101305daeb067995acae9314302bf72749cfc86c0d09840009ec9"
+    },
+    {
+      "path": "videos/tutorials/shop-setup/connect-phone-hotspot-v1.srt",
+      "bytes": 1908,
+      "sha256": "eb95b6041f48a4636ef5dbc30cbd81bddad5456d7145e039f9c63b2b7928dde7"
+    }
+  ]
+}
