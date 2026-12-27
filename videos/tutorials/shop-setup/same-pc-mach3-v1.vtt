@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:04.427
+Designing on the computer beside your cutter? This is the
+
+2
+00:00:04.427 --> 00:00:08.404
+simple route. Use FoamCut Desktop on that Windows PC. Generate
+
+3
+00:00:08.404 --> 00:00:12.381
+your path, check the machine, then press Start. You do
+
+4
+00:00:12.381 --> 00:00:14.370
+not need the shop inbox.
+
+5
+00:00:15.570 --> 00:00:19.990
+First, open Mach three with your usual machine profile. Keep
+
+6
+00:00:19.990 --> 00:00:24.410
+your existing controller plugged in. In FoamCut, open File, then
+
+7
+00:00:24.410 --> 00:00:28.830
+Connect cutting machine. Choose Mach three. FoamCut finds it automatically.
+
+8
+00:00:28.830 --> 00:00:33.250
+You only need to set this up once per session.
+
+9
+00:00:34.450 --> 00:00:38.412
+Import or draw your design. Press Generate Path. FoamCut loads
+
+10
+00:00:38.412 --> 00:00:42.374
+the finished path into connected, idle Mach three, and opens
+
+11
+00:00:42.374 --> 00:00:46.336
+the controls. Look for Path loaded in Mach three. Sending
+
+12
+00:00:46.336 --> 00:00:50.298
+the path does not move the machine or turn on
+
+13
+00:00:50.298 --> 00:00:51.090
+wire heat.
+
+14
+00:00:52.290 --> 00:00:56.985
+Check the path, stock, wire, and cutting area. Keep the
+
+15
+00:00:56.985 --> 00:01:01.679
+physical emergency stop within reach. When everything is ready, press
+
+16
+00:01:01.679 --> 00:01:06.374
+Start. Pause turns wire heat off. Resume reheats before moving.
+
+17
+00:01:06.374 --> 00:01:10.130
+Stop stops the job and turns heat off.
+
+18
+00:01:11.330 --> 00:01:15.096
+If Mach three is busy, FoamCut leaves the current job
+
+19
+00:01:15.096 --> 00:01:18.862
+alone. If sending fails, read the message and check Mach
+
+20
+00:01:18.862 --> 00:01:22.628
+three. When it is ready, use Send job to Mach
+
+21
+00:01:22.628 --> 00:01:26.393
+three to try again. Need more help? Press Send to
+
+22
+00:01:26.393 --> 00:01:26.770
+support.
+
+23
+00:01:27.970 --> 00:01:31.779
+You can always find this guide inside FoamCut. Open File,
+
+24
+00:01:31.779 --> 00:01:35.587
+then Cutter setup and videos. Or press the question mark
+
+25
+00:01:35.587 --> 00:01:39.396
+beside the Mach three heading. The guide opens with the
+
+26
+00:01:39.396 --> 00:01:43.205
+same computer steps and this video. Scroll down for the
+
+27
+00:01:43.205 --> 00:01:45.490
+two computer and phone hotspot guides.
+
+28
+00:01:46.690 --> 00:01:51.046
+That is it. On your cutting PC: Generate Path, check
+
+29
+00:01:51.046 --> 00:01:55.401
+the machine, then Start. Keep FoamCut and Mach three open.
+
+30
+00:01:55.401 --> 00:01:58.450
+Your cutting area stays under your control.

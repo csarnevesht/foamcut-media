@@ -1,0 +1,58 @@
+{
+  "release": "same-pc-test-2026-12-27",
+  "guide": "https://foamcut.io/connect-cutter",
+  "installerSource": "b2ebc9aef9223113e448176d2de53a976f00eb67",
+  "voice": {
+    "name": "Talia - Warm Confident Narrator",
+    "id": "xt1AC3mKnyqJYvD3KK90",
+    "model": "eleven_v4"
+  },
+  "simulatedMach3": true,
+  "music": false,
+  "assets": [
+    {
+      "path": "videos/tutorials/shop-setup/same-pc-mach3-v1.mp4",
+      "bytes": 11916482,
+      "sha256": "8e45735f4454e08c6f6f507467782efbf41d50ee16b6b1e5d0f68dade5a93ef0"
+    },
+    {
+      "path": "videos/tutorials/shop-setup/same-pc-mach3-v1.srt",
+      "bytes": 2566,
+      "sha256": "aa258d9727b767f2c2ad8c9dad5bc3edb2e661ad2d6800427ec6722bccb3db07"
+    },
+    {
+      "path": "videos/tutorials/shop-setup/same-pc-mach3-v1.vtt",
+      "bytes": 2574,
+      "sha256": "a707a30b0adaafe884f1e9a8d6572d48b28b5d5fbd6e3f2ad7efb951281fdddc"
+    },
+    {
+      "path": "images/tutorials/shop-setup/same-poster-v1.jpg",
+      "bytes": 74808,
+      "sha256": "e61b6d11545721947a51bea8a917f8fbe44c02a14dbce1b3a886b7ae6297981b"
+    },
+    {
+      "path": "images/tutorials/shop-setup/from-app-file-v1.png",
+      "bytes": 52356,
+      "sha256": "618eaf527d7c90291b85a13959c93fbb96bf1aca7ed38b38d5590da70b8f38d8"
+    },
+    {
+      "path": "images/tutorials/shop-setup/from-app-question-v1.png",
+      "bytes": 61282,
+      "sha256": "8d66c5abd7360777acc5a0482f33ffe54d79b95538073f38e0807261ecc06c52"
+    },
+    {
+      "path": "images/tutorials/shop-setup/from-app-help-v1.png",
+      "bytes": 18672,
+      "sha256": "4b39ec142d70d608240eec59c0d16b822aa230b9948e4d6af561663489fc2ada"
+    }
+  ],
+  "installer": {
+    "sha256": "04048b71e135658c5c0cc18ef64a92400ced07b62f1168b30e4b13dbb0003a7b",
+    "realMach3Hardware": "pending",
+    "sourceCommit": "b2ebc9aef9223113e448176d2de53a976f00eb67",
+    "windowsInstallSmoke": "passed",
+    "version": "1.0.231"
+  },
+  "durationSeconds": 119.329,
+  "windowsValidationRun": "https://github.com/csarnevesht/foamCut/actions/runs/52150507093"
+}
