@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:04.359
+Designing on the computer beside your cutter? This is the
+
+2
+00:00:04.359 --> 00:00:08.267
+simple route. Use FoamCut Desktop on that Windows PC. Generate
+
+3
+00:00:08.267 --> 00:00:12.176
+your path, check the machine, then press Start. You do
+
+4
+00:00:12.176 --> 00:00:14.130
+not need the shop inbox.
+
+5
+00:00:15.330 --> 00:00:19.751
+First, open Mach three with the machine setup you normally
+
+6
+00:00:19.751 --> 00:00:24.172
+use. Keep the cutter plugged in. In FoamCut, open Download
+
+7
+00:00:24.172 --> 00:00:28.593
+and Stream, then Connect cutting machine. Choose Mach three. FoamCut
+
+8
+00:00:28.593 --> 00:00:32.130
+finds it for you. Leave both programs open.
+
+9
+00:00:33.330 --> 00:00:37.330
+Import or draw your design. Press Generate Path. FoamCut loads
+
+10
+00:00:37.330 --> 00:00:41.330
+the finished path into connected, idle Mach three, and opens
+
+11
+00:00:41.330 --> 00:00:45.330
+the controls. Look for Path loaded in Mach three. Sending
+
+12
+00:00:45.330 --> 00:00:49.330
+the path does not move the machine or turn on
+
+13
+00:00:49.330 --> 00:00:50.130
+wire heat.
+
+14
+00:00:51.330 --> 00:00:56.067
+Check the path, stock, wire, and cutting area. Keep the
+
+15
+00:00:56.067 --> 00:01:00.804
+physical emergency stop within reach. When everything is ready, press
+
+16
+00:01:00.804 --> 00:01:05.541
+Start. Pause turns wire heat off. Resume reheats before moving.
+
+17
+00:01:05.541 --> 00:01:09.330
+Stop stops the job and turns heat off.
+
+18
+00:01:10.530 --> 00:01:14.373
+If Mach three is busy, FoamCut leaves the current job
+
+19
+00:01:14.373 --> 00:01:18.217
+alone. If sending fails, check the message and check Mach
+
+20
+00:01:18.217 --> 00:01:22.060
+three. When it is ready, press Send job to Mach
+
+21
+00:01:22.060 --> 00:01:25.904
+three to try again. Need help? Open Send to another
+
+22
+00:01:25.904 --> 00:01:28.210
+computer, then press Send to support.
+
+23
+00:01:29.410 --> 00:01:33.410
+Need the instructions again? Open Download and Stream, then Cutter
+
+24
+00:01:33.410 --> 00:01:37.410
+setup and videos. Here are the steps, the installer, and
+
+25
+00:01:37.410 --> 00:01:41.410
+all three videos. You can also click the question mark
+
+26
+00:01:41.410 --> 00:01:45.410
+beside Mach three is connected. It opens the guide for
+
+27
+00:01:45.410 --> 00:01:46.210
+this computer.
+
+28
+00:01:47.410 --> 00:01:51.854
+That is it. On your cutting PC: Generate Path, check
+
+29
+00:01:51.854 --> 00:01:56.299
+the machine, then Start. Keep FoamCut and Mach three open.
+
+30
+00:01:56.299 --> 00:01:59.410
+Your cutting area stays under your control.

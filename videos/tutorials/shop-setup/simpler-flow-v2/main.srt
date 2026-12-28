@@ -1,0 +1,103 @@
+1
+00:00:00,450 --> 00:00:05,200
+This is your design computer. This is the Windows computer beside your cutter.
+
+2
+00:00:05,200 --> 00:00:09,951
+Both need internet to send and receive jobs. They do not need the
+
+3
+00:00:09,951 --> 00:00:13,970
+same Wi Fi. The cutter stays connected to its usual computer.
+
+4
+00:00:15,210 --> 00:00:20,371
+On the computer beside the cutter, install FoamCut Desktop and activate your license.
+
+5
+00:00:20,371 --> 00:00:25,533
+Keep your usual Mach three setup working. This computer receives the job for
+
+6
+00:00:25,533 --> 00:00:25,930
+you.
+
+7
+00:00:27,170 --> 00:00:33,436
+On the cutting computer, open Download and Stream, then Send to shop, Shop
+
+8
+00:00:33,436 --> 00:00:39,702
+inbox. Open Send to another computer. Choose Shop inbox, This P C. Press
+
+9
+00:00:39,702 --> 00:00:45,968
+Enable internet inbox. Leave automatic Windows startup checked. You only set this up
+
+10
+00:00:45,968 --> 00:00:46,450
+once.
+
+11
+00:00:47,690 --> 00:00:53,087
+On your design computer, finish the cutting path. Open Download and Stream, then
+
+12
+00:00:53,087 --> 00:00:58,484
+Send to shop, Shop inbox. Open Send to another computer. Choose your cutting
+
+13
+00:00:58,484 --> 00:01:03,050
+computer and press Send to shop. No files to copy yourself.
+
+14
+00:01:04,290 --> 00:01:09,742
+If the cutting computer is offline, the job waits. Leave FoamCut running on
+
+15
+00:01:09,742 --> 00:01:15,194
+that computer. It receives the job automatically when internet returns. Need phone internet?
+
+16
+00:01:15,194 --> 00:01:18,130
+The separate hotspot guide shows you how.
+
+17
+00:01:19,370 --> 00:01:24,189
+Back at the cutter, click Review job. Check the drawing and settings. Tick
+
+18
+00:01:24,189 --> 00:01:29,007
+the box when you have checked the machine too. Then click Load reviewed
+
+19
+00:01:29,007 --> 00:01:30,490
+job into Mach three.
+
+20
+00:01:31,730 --> 00:01:36,568
+Check the stock and wire at the cutter. When everything is ready, press
+
+21
+00:01:36,568 --> 00:01:40,290
+Start. Receiving a job never starts the machine by itself.
+
+22
+00:01:41,530 --> 00:01:46,703
+Something wrong? Press Send to support. FoamCut collects the connection details and sends
+
+23
+00:01:46,703 --> 00:01:51,875
+them for you. No files to attach. If internet is down, it saves
+
+24
+00:01:51,875 --> 00:01:56,650
+your request and sends it after reconnecting. Your cutting file stays private.
+
+25
+00:01:57,850 --> 00:02:03,410
+Keep the cutting computer online, awake, and running FoamCut. Send from your design
+
+26
+00:02:03,410 --> 00:02:08,970
+computer. Review and start beside the cutter. That is the whole daily routine.

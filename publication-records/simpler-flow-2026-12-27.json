@@ -1,0 +1,332 @@
+{
+  "release": "simpler-flow-2026-12-27",
+  "version": "1.0.232",
+  "appSourceCommit": "3fb1f48f80b94a729aaaa2354afac577b1a3d9f6",
+  "installerBuild": {
+    "version": "1.0.232",
+    "windowsInstallSmoke": "passed",
+    "realMach3Hardware": "pending",
+    "sha256": "dc5fd9142311edefd9d8d9037f7d9056d8b194b4e43787a12006b86309ed1a72",
+    "sourceCommit": "3fb1f48f80b94a729aaaa2354afac577b1a3d9f6"
+  },
+  "realMach3Hardware": "pending shop test",
+  "noProductionSupportReportSent": true,
+  "videos": [
+    {
+      "kind": "same",
+      "file": "FoamCut-Same-PC-Mach3-Talia.mp4",
+      "durationSeconds": 120.245,
+      "voice": {
+        "voiceName": "Talia - Warm Confident Narrator",
+        "voiceId": "xt1AC3mKnyqJYvD3KK90",
+        "model": "eleven_v4",
+        "settings": {
+          "stability": 0.5,
+          "similarity_boost": 0.75
+        },
+        "matchedSource": "output/surf-confident-talia/voice-provenance.json",
+        "requestedChat": "Explore FoamCut drafting video ideas",
+        "newNarration": true,
+        "music": false
+      },
+      "music": false,
+      "liveMachineFootage": false,
+      "chapters": [
+        {
+          "id": "intro",
+          "title": "One PC. One simple flow.",
+          "startSeconds": 0.0,
+          "duration": 14.88
+        },
+        {
+          "id": "connect",
+          "title": "Connect once",
+          "startSeconds": 14.88,
+          "duration": 18.0
+        },
+        {
+          "id": "generate",
+          "title": "Generate Path does the sending",
+          "startSeconds": 32.88,
+          "duration": 18.0
+        },
+        {
+          "id": "start",
+          "title": "Check. Then Start.",
+          "startSeconds": 50.88,
+          "duration": 19.2
+        },
+        {
+          "id": "retry",
+          "title": "If sending needs a hand",
+          "startSeconds": 70.08,
+          "duration": 18.88
+        },
+        {
+          "id": "help",
+          "title": "Your instructions and videos",
+          "startSeconds": 88.96,
+          "duration": 18.0
+        },
+        {
+          "id": "finish",
+          "title": "Generate Path \u2192 Check \u2192 Start",
+          "startSeconds": 106.96,
+          "duration": 13.2
+        }
+      ]
+    },
+    {
+      "kind": "main",
+      "file": "FoamCut-Send-to-Shop-Simple-Talia.mp4",
+      "durationSeconds": 129.768,
+      "voice": {
+        "voiceName": "Talia - Warm Confident Narrator",
+        "voiceId": "xt1AC3mKnyqJYvD3KK90",
+        "model": "eleven_v4",
+        "settings": {
+          "stability": 0.5,
+          "similarity_boost": 0.75
+        },
+        "matchedSource": "output/surf-confident-talia/voice-provenance.json",
+        "requestedChat": "Explore FoamCut drafting video ideas",
+        "newNarration": true,
+        "music": false
+      },
+      "music": false,
+      "liveMachineFootage": false,
+      "chapters": [
+        {
+          "id": "overview",
+          "title": "Two computers. Both online.",
+          "startSeconds": 0.0,
+          "duration": 14.76
+        },
+        {
+          "id": "once",
+          "title": "On the cutting PC. Just once.",
+          "startSeconds": 14.76,
+          "duration": 11.96
+        },
+        {
+          "id": "enable",
+          "title": "Set up this cutting PC once.",
+          "startSeconds": 26.72,
+          "duration": 20.52
+        },
+        {
+          "id": "send",
+          "title": "On your design computer: Send.",
+          "startSeconds": 47.239999999999995,
+          "duration": 16.6
+        },
+        {
+          "id": "waiting",
+          "title": "Offline? Your job waits.",
+          "startSeconds": 63.839999999999996,
+          "duration": 15.08
+        },
+        {
+          "id": "review",
+          "title": "At the cutter: Review.",
+          "startSeconds": 78.92,
+          "duration": 12.36
+        },
+        {
+          "id": "start",
+          "title": "Ready? Press Start.",
+          "startSeconds": 91.28,
+          "duration": 9.8
+        },
+        {
+          "id": "help",
+          "title": "Need help? One button.",
+          "startSeconds": 101.08,
+          "duration": 16.32
+        },
+        {
+          "id": "finish",
+          "title": "Send. Review. Start.",
+          "startSeconds": 117.4,
+          "duration": 12.32
+        }
+      ]
+    },
+    {
+      "kind": "phone",
+      "file": "FoamCut-Phone-Hotspot-Talia.mp4",
+      "durationSeconds": 96.608,
+      "voice": {
+        "voiceName": "Talia - Warm Confident Narrator",
+        "voiceId": "xt1AC3mKnyqJYvD3KK90",
+        "model": "eleven_v4",
+        "settings": {
+          "stability": 0.5,
+          "similarity_boost": 0.75
+        },
+        "matchedSource": "output/surf-confident-talia/voice-provenance.json",
+        "requestedChat": "Explore FoamCut drafting video ideas",
+        "newNarration": true,
+        "music": false
+      },
+      "music": false,
+      "liveMachineFootage": false,
+      "chapters": [
+        {
+          "id": "phone-overview",
+          "title": "No shop Wi-Fi? Borrow your phone\u2019s internet.",
+          "startSeconds": 0.0,
+          "duration": 13.8
+        },
+        {
+          "id": "iphone",
+          "title": "Have an iPhone? Do this.",
+          "startSeconds": 13.8,
+          "duration": 16.6
+        },
+        {
+          "id": "android",
+          "title": "Have an Android phone? Do this instead.",
+          "startSeconds": 30.400000000000002,
+          "duration": 15.24
+        },
+        {
+          "id": "windows",
+          "title": "On the cutting PC: one button.",
+          "startSeconds": 45.64,
+          "duration": 17.48
+        },
+        {
+          "id": "choose-phone",
+          "title": "Choose your phone. Enter its password.",
+          "startSeconds": 63.120000000000005,
+          "duration": 10.44
+        },
+        {
+          "id": "check",
+          "title": "FoamCut checks for you.",
+          "startSeconds": 73.56,
+          "duration": 12.52
+        },
+        {
+          "id": "phone-finish",
+          "title": "That\u2019s it. Leave your phone nearby.",
+          "startSeconds": 86.08,
+          "duration": 10.44
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "file": "FoamCut-Phone-Hotspot-Talia.mp4",
+      "bytes": 6258971,
+      "sha256": "27ed9e767a6cb74077c6ad3410ff1ed0d68f2dc8a477d9ab3da76fc5265a7999"
+    },
+    {
+      "file": "FoamCut-Same-PC-Mach3-Talia.mp4",
+      "bytes": 11506191,
+      "sha256": "4259cc0322d9eaebadb36c32912ffa269b5d35d6a771fa8d7e623d1e3667cff3"
+    },
+    {
+      "file": "FoamCut-Send-to-Shop-Simple-Talia.mp4",
+      "bytes": 8981748,
+      "sha256": "e5d4fecd5b9c27141e064427db01de124d8e334f960a029bfee6ab91767c1951"
+    },
+    {
+      "file": "FoamCut-Windows-Setup-1.0.232.exe",
+      "bytes": 151517517,
+      "sha256": "dc5fd9142311edefd9d8d9037f7d9056d8b194b4e43787a12006b86309ed1a72"
+    },
+    {
+      "file": "FoamCut-Windows-Setup-1.0.232.exe.sha256",
+      "bytes": 101,
+      "sha256": "baaf78acccf3d71b1a4c4791d68bff51e14bcdff6c3b16985dda39900cbab92a"
+    },
+    {
+      "file": "from-app-download.png",
+      "bytes": 298151,
+      "sha256": "db9fd7c2abda6c74d9b37332809bfe377bfcfb9622d85d525b9f167fbfb878f1"
+    },
+    {
+      "file": "from-app-help.png",
+      "bytes": 197820,
+      "sha256": "55f9864ebd325f297b6922a8131825d6a62fd9bb95d7981d1ad787bfcffbf228"
+    },
+    {
+      "file": "from-app-question.png",
+      "bytes": 397144,
+      "sha256": "24dda0ee65e7285bbc5e8bc9228dd857b48a56937a471275e60ac93e14384425"
+    },
+    {
+      "file": "main-poster-v2.jpg",
+      "bytes": 47951,
+      "sha256": "4a3d3e24f20ba9f00351bff3750d2b74105b344827381540bb9e7a691c51e0ad"
+    },
+    {
+      "file": "main-transcript.md",
+      "bytes": 2408,
+      "sha256": "5ca88ec4a98795732206323322b0122ad03d23ee8928e64316db8422815546aa"
+    },
+    {
+      "file": "main.srt",
+      "bytes": 2612,
+      "sha256": "8fea4b7c2cba47829fd66951358cda323ef0cb46d262969fefc5ee93f2b2eb7e"
+    },
+    {
+      "file": "main.vtt",
+      "bytes": 2620,
+      "sha256": "53ce6416040bb79d4d4bfaad54f38c8ab3f3b8ae9c8138a9e7b9a88acd573152"
+    },
+    {
+      "file": "phone-poster-v2.jpg",
+      "bytes": 47833,
+      "sha256": "af6978040e9e4dd7d0f4812fac1034a70b8d0f85665eb50366bb0e50082ce59f"
+    },
+    {
+      "file": "phone-transcript.md",
+      "bytes": 1935,
+      "sha256": "7c56287eb807b69f59e1087f96014100a03594b752beb7ff34c3c26e94d2caff"
+    },
+    {
+      "file": "phone.srt",
+      "bytes": 1917,
+      "sha256": "656d81f16b17b38f59ed96a02112783298bae47dce5ed5776d5dbe7173de0821"
+    },
+    {
+      "file": "phone.vtt",
+      "bytes": 1925,
+      "sha256": "6ef024807f06ae257c821a0b465cef9e4973daa6af93e3f961ce64e4e92093fd"
+    },
+    {
+      "file": "same-pc-build.json",
+      "bytes": 245,
+      "sha256": "7d1998212adf5ba5e4e4694bfa4283205cd2483e5e8abb69bdf185f1d13311d8"
+    },
+    {
+      "file": "same-poster-v2.jpg",
+      "bytes": 74720,
+      "sha256": "ba2b689f191d4a554fe08ed49d35127605a9a62ae75cfa0c9ddec48fc241408b"
+    },
+    {
+      "file": "same-transcript.md",
+      "bytes": 1900,
+      "sha256": "c7310a57912cbe63bed9bcc43eda342d54755b7b3cf892b77db280da920f693f"
+    },
+    {
+      "file": "same.srt",
+      "bytes": 2565,
+      "sha256": "8c640feb87ed9fe1d56b378cac1ffa375cc470b053e49ea2014a6bb0f12906be"
+    },
+    {
+      "file": "same.vtt",
+      "bytes": 2573,
+      "sha256": "8100aac1c9909d570e21cc26aac60beed8742bfcf784195e8a44f261a7ebc09e"
+    },
+    {
+      "file": "verification.md",
+      "bytes": 1042,
+      "sha256": "47bb16bcc49143f6c227ca5d1f706742fa9a4cfbad684c4b7e2aaaa85d410ac0"
+    }
+  ]
+}

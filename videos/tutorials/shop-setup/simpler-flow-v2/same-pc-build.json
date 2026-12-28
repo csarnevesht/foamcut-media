@@ -1,0 +1,7 @@
+{
+  "version": "1.0.232",
+  "windowsInstallSmoke": "passed",
+  "realMach3Hardware": "pending",
+  "sha256": "dc5fd9142311edefd9d8d9037f7d9056d8b194b4e43787a12006b86309ed1a72",
+  "sourceCommit": "3fb1f48f80b94a729aaaa2354afac577b1a3d9f6"
+}
