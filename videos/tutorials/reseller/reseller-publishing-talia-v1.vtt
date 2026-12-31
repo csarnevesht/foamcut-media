@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.900
+To update a connected customer’s workspace, use your private upload link.
+
+00:00:04.900 --> 00:00:07.310
+Check the heading before you upload.
+
+00:00:07.310 --> 00:00:09.800
+This page is for FoamCAD.
+
+00:00:09.800 --> 00:00:13.380
+For FoamCAM, open foamcut.io/foamcamupload.
+
+00:00:13.380 --> 00:00:18.610
+Enter your registered email and request a link.
+
+00:00:18.610 --> 00:00:22.700
+Open it from your inbox, or enter the backup code.
+
+00:00:22.700 --> 00:00:26.760
+Drop a self-contained HTML file, or a zip with index.html
+
+00:00:26.760 --> 00:00:31.550
+and its supporting files, into the upload area.
+
+00:00:31.550 --> 00:00:34.300
+Keep your private link to yourself.
+
+00:00:34.300 --> 00:00:37.980
+Verify the file name and product, then click Upload.
+
+00:00:37.980 --> 00:00:44.300
+FoamCut adds licensing and code protection, and labels the build with the product and time.
+
+00:00:44.300 --> 00:00:48.930
+If you see awaiting approval, customers still have the previous version.
+
+00:00:48.930 --> 00:00:55.400
+Once approved, linked computers can load the update when they reopen that workspace online.
+
+00:00:55.400 --> 00:01:01.690
+Give customers your setup code so they can link their workspace at activation or in Settings.
+
+00:01:01.690 --> 00:01:05.500
+Keep the publisher link and your setup PIN private.
+
+00:01:05.500 --> 00:01:09.620
+Publishing a web build does not update a disconnected computer.
+
+00:01:09.620 --> 00:01:17.300
+For FoamCut Offline, transfer the new offline installer by USB and keep the existing license file.

@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.890
+Use the installer supplied by your reseller.
+
+00:00:02.890 --> 00:00:06.710
+On the Windows computer that will run the cutter, open
+
+00:00:06.710 --> 00:00:10.500
+FoamCut Offline Setup and follow the installation prompts.
+
+00:00:10.500 --> 00:00:12.460
+Launch FoamCut Offline.
+
+00:00:12.460 --> 00:00:15.530
+Choose Save Hardware ID to file.
+
+00:00:15.530 --> 00:00:19.300
+This identifies the computer that will run your apps.
+
+00:00:19.300 --> 00:00:22.880
+Email Hardware-ID.txt to your reseller.
+
+00:00:22.880 --> 00:00:30.000
+If the cutting computer is offline, move the file to a connected device using a USB drive.
+
+00:00:30.000 --> 00:00:33.230
+Your reseller will email a license attachment.
+
+00:00:33.230 --> 00:00:40.500
+Save the file ending in .foamcut-license, and copy it to the same cutting computer.
+
+00:00:40.500 --> 00:00:42.470
+Open FoamCut Offline.
+
+00:00:42.470 --> 00:00:46.320
+Under Import license file, choose the license attachment.
+
+00:00:46.320 --> 00:00:51.500
+The text file you sent earlier is only for identifying this computer.
+
+00:00:51.500 --> 00:00:53.860
+A single app opens directly.
+
+00:00:53.860 --> 00:00:57.350
+If you received a bundle, switch apps using the tabs.
+
+00:00:57.350 --> 00:01:02.300
+Keep your license file for reinstallation on this same computer.
